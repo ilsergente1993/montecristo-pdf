@@ -1,0 +1,8 @@
+<!--
+tags: [bars, hamburger, navigation, burger, menu, control, operation, function, interface, management]
+category: System
+version: "1.11"
+unicode: "ec42"
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24">
+  <g fill="#2e3436"><path d="M 4,5 A 1,1 0 0 0 3,6 1,1 0 0 0 4,7 H 20 A 1,1 0 0 0 21,6 1,1 0 0 0 20,5 Z" /><path d="m 4,11 a 1,1 0 0 0 -1,1 1,1 0 0 0 1,1 h 16 a 1,1 0 0 0 1,-1 1,1 0 0 0 -1,-1 z" /><path d="m 4,17 a 1,1 0 0 0 -1,1 1,1 0 0 0 1,1 h 16 a 1,1 0 0 0 1,-1 1,1 0 0 0 -1,-1 z" /></g></svg>

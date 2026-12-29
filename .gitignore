@@ -1,0 +1,9 @@
+build/*/*/
+build-*/
+run.log
+*.log
+.build-win.lock
+montecristo
+
+engine/mupdf/
+engine/mupdf-*-source.tar.gz

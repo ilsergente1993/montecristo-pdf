@@ -1,0 +1,4 @@
+#ifndef PDFVIEWER_TAB_SEARCH_H
+#define PDFVIEWER_TAB_SEARCH_H
+
+#endif

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24">
+  <!--
+  Disegnata a mano (09/10/2026), verticale dal 16/10/2026: due frecce che si
+  allontanano in alto e in basso = apri tutti i rami dell'albero componenti 3D.
+  Tracciati pieni, non stroke (con GTK 4.20+ un'icona a tratto e' invisibile,
+  vedi CMakeLists.txt). Il commento sta dentro <svg>: GTK riconosce il formato
+  dai primi byte del file, e un commento lungo in testa lo rende "non
+  riconosciuto".
+  -->
+  <g fill="#2e3436">
+    <path d="M 18,8 16.6,9.4 12,4.8 7.4,9.4 6,8 12,2 Z" />
+    <path d="M 18,16 12,22 6,16 7.4,14.6 12,19.2 16.6,14.6 Z" />
+  </g>
+</svg>

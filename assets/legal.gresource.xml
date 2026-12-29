@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gresources>
+  <gresource prefix="/org/pdfviewer/legal">
+    <file alias="3D-MODULES-LICENSE.md" compressed="true">3D-MODULES-LICENSE.md</file>
+  </gresource>
+</gresources>

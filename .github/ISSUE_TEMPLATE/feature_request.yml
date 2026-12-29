@@ -1,0 +1,36 @@
+name: Feature request
+description: Suggest something Montecristo should do, or do better
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        English or Italian are both fine. Please describe the idea in words: code contributions are not accepted (see [CONTRIBUTING.md](https://github.com/ilsergente1993/montecristo-pdf/blob/main/CONTRIBUTING.md)).
+  - type: textarea
+    id: need
+    attributes:
+      label: What are you trying to do?
+      description: The task or problem, before the solution.
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like Montecristo to do?
+    validations:
+      required: true
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Where do you use it?
+      options:
+        - Windows
+        - Linux
+        - Both
+    validations:
+      required: true
+  - type: textarea
+    id: extra
+    attributes:
+      label: Examples
+      description: Sample files you have the right to share, screenshots, or how you do it today. Issues are public, so nothing confidential.

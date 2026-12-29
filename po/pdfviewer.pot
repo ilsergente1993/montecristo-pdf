@@ -1,0 +1,4721 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the pdfviewer package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: pdfviewer 0.6.3\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-29 18:02+0100\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
+
+#: src/app/application.cpp:102
+msgid "Print the version and exit"
+msgstr ""
+
+#: src/app/application.cpp:104
+msgid "Open a separate window instead of using the running one"
+msgstr ""
+
+#: src/app/application.cpp:106
+msgid "Go to page N (1 is the first); only for the first file"
+msgstr ""
+
+#: src/app/application.cpp:108
+msgid ""
+"Go to a destination given as a URI fragment, with or without the leading # "
+"(e.g. nameddest=Chapter2 or page=12); only for the first file"
+msgstr ""
+
+#: src/app/application.cpp:110
+msgid "Zoom: a percentage (150 or 150%), actual, fit-width or fit-page"
+msgstr ""
+
+#: src/app/application.cpp:112
+msgid "Page layout: continuous (scrolling) or paged (one row at a time)"
+msgstr ""
+
+#: src/app/application.cpp:114
+msgid "Pages side by side: 1 or 2 (dual)"
+msgstr ""
+
+#: src/app/application.cpp:116
+msgid "Rotate the view clockwise by 0, 90, 180 or 270 degrees"
+msgstr ""
+
+#: src/app/application.cpp:118
+msgid "Open the search bar and search for TEXT, jumping to the first result"
+msgstr ""
+
+#: src/app/application.cpp:120
+msgid "With --search: match upper and lower case"
+msgstr ""
+
+#: src/app/application.cpp:122
+msgid "With --search: whole words only"
+msgstr ""
+
+#: src/app/application.cpp:124
+msgid "With --search: TEXT is a regular expression"
+msgstr ""
+
+#: src/app/application.cpp:126
+msgid "Open the table of contents panel"
+msgstr ""
+
+#: src/app/application.cpp:128
+msgid "Open the documents covered (Undercover mode)"
+msgstr ""
+
+#: src/app/application.cpp:130
+msgid "Show the window fullscreen"
+msgstr ""
+
+#: src/app/application.cpp:134
+msgid ""
+"Optimize a PDF without opening a window; options in montecristo --optimize --"
+"help"
+msgstr ""
+
+#: src/app/application.cpp:141
+msgid ""
+"Zoom, layout, rotation, search, table of contents and undercover apply to "
+"every file on the command line; --page and --goto-dest only to the first. "
+"With no file, they apply to the active document of the running window."
+msgstr ""
+
+#: src/app/application.cpp:156
+msgid ""
+"Opens the documents given on the command line. This build has no other "
+"command-line options."
+msgstr ""
+
+#: src/app/app_state.cpp:135 src/ui/window_shell.cpp:1004
+#: src/app/tab_lifecycle.cpp:1396 src/app/tab_lifecycle.cpp:1514
+#: src/ui/window_actions.cpp:1288 src/tools/source_window.cpp:251
+#: src/tools/source_window.cpp:314 src/tools/source_window.cpp:432
+#: src/tools/organize_bar.cpp:411
+msgid "Save"
+msgstr ""
+
+#: src/app/app_state.cpp:185
+msgid "Saved!"
+msgstr ""
+
+#: src/app/app_bridge.cpp:272
+msgid "Flatten the watermark into the pages?"
+msgstr ""
+
+#: src/app/app_bridge.cpp:273 src/app/tab_lifecycle.cpp:1394
+#: src/app/tab_lifecycle.cpp:1509
+msgid ""
+"Saving writes the watermark permanently into the page content. After that it "
+"can no longer be edited or removed."
+msgstr ""
+
+#: src/app/app_bridge.cpp:275 src/app/app_bridge.cpp:388
+#: src/dialogs/settings_dialog.cpp:952 src/dialogs/settings_dialog.cpp:996
+#: src/dialogs/settings_dialog.cpp:1164 src/dialogs/optimize_dialog.cpp:321
+#: src/dialogs/optimize_dialog.cpp:560 src/app/tab_lifecycle.cpp:1396
+#: src/app/tab_lifecycle.cpp:1514 src/app/tab_lifecycle.cpp:1659
+#: src/model/tab_hover.cpp:586 src/model/link_actions.cpp:274
+#: src/ui/window_actions.cpp:1200 src/ui/window_actions.cpp:1288
+#: src/tools/protect_bar.cpp:675 src/tools/protect_bar.cpp:864
+#: src/tools/protect_bar.cpp:887 src/tools/source_window.cpp:145
+#: src/tools/source_window.cpp:251 src/tools/source_window.cpp:432
+#: src/ui/rich_text_view.cpp:517 src/tools/annot_bar.cpp:562
+#: src/tools/annot_bar.cpp:587 src/ui/markup_style_bar.cpp:192
+#: src/dialogs/link_dialog.cpp:99 src/tools/organize_bar.cpp:287
+#: src/model/organize_ops.cpp:1128 src/model/organize_ops.cpp:1267
+#: src/model/organize_ops.cpp:1454
+msgid "Cancel"
+msgstr ""
+
+#: src/app/app_bridge.cpp:275
+msgid "Save and flatten"
+msgstr ""
+
+#: src/app/app_bridge.cpp:300 src/ui/window_actions.cpp:1567
+msgid "Save failed: the destination must be a local file."
+msgstr ""
+
+#: src/app/app_bridge.cpp:324 src/ui/window_actions.cpp:1584
+msgid "Save failed: the file is open in Montecristo. Choose another name."
+msgstr ""
+
+#: src/app/app_bridge.cpp:351
+msgid "Save repaired document"
+msgstr ""
+
+#: src/app/app_bridge.cpp:386
+msgid "Save the repaired document?"
+msgstr ""
+
+#: src/app/app_bridge.cpp:388 src/tools/protect_bar.cpp:676
+#: src/tools/source_window.cpp:145
+msgid "Continue"
+msgstr ""
+
+#: src/app/open_failure.cpp:44 src/app/open_failure.cpp:208
+#, c-format
+msgid "Repairing %d%%"
+msgstr ""
+
+#: src/app/open_failure.cpp:87
+#, c-format
+msgid "Unable to repair \"%s\""
+msgstr ""
+
+#: src/app/open_failure.cpp:88
+#, c-format
+msgid "Unable to reload \"%s\" after saving"
+msgstr ""
+
+#: src/app/open_failure.cpp:89
+#, c-format
+msgid "Unable to open \"%s\""
+msgstr ""
+
+#: src/app/open_failure.cpp:93
+#, c-format
+msgid "File: %s"
+msgstr ""
+
+#: src/app/open_failure.cpp:98
+msgid ""
+"\"Repair\" rebuilds the structure of the document in memory. The file is not "
+"changed until you save it."
+msgstr ""
+
+#: src/app/open_failure.cpp:104 src/app/open_failure.cpp:105
+#: src/app/tab_lifecycle.cpp:1175 src/model/tab_annotations.cpp:3598
+#: src/ui/window_actions.cpp:346 src/dialogs/watermark_dialog.cpp:301
+msgid "Close"
+msgstr ""
+
+#: src/app/open_failure.cpp:104 src/app/open_failure.cpp:105
+#: src/model/tab_annotations.cpp:3598
+msgid "Copy details"
+msgstr ""
+
+#: src/app/open_failure.cpp:104
+msgid "Repair"
+msgstr ""
+
+#: src/app/open_failure.cpp:182
+#, c-format
+msgid "Repaired document: %d of %d page recovered"
+msgid_plural "Repaired document: %d of %d pages recovered"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/app/open_failure.cpp:187
+msgid "Repaired document, not saved"
+msgstr ""
+
+#: src/app/open_failure.cpp:187
+msgid "Repaired document"
+msgstr ""
+
+#: src/app/open_failure.cpp:189
+msgid "File structure repaired on open"
+msgstr ""
+
+#: src/app/open_failure.cpp:193
+msgid ""
+"The structure of the file was rebuilt in memory. \"Save\" writes an intact "
+"file: you choose where, the damaged file too."
+msgstr ""
+
+#: src/app/open_failure.cpp:195
+msgid ""
+"The file has a damaged structure, rebuilt in memory on open. \"Save\" writes "
+"an intact file."
+msgstr ""
+
+#: src/app/open_failure.cpp:197
+msgid "The file has a damaged structure, rebuilt in memory on open."
+msgstr ""
+
+#: src/app/document_open.cpp:69
+msgid "Open document"
+msgstr ""
+
+#: src/app/document_open.cpp:74
+msgid "All supported documents"
+msgstr ""
+
+#: src/app/document_open.cpp:86
+msgid "Comics (CBZ)"
+msgstr ""
+
+#: src/ui/window_shell.cpp:804
+msgid "Show/hide the document outline"
+msgstr ""
+
+#: src/ui/window_shell.cpp:813
+msgid "Fit Width"
+msgstr ""
+
+#: src/ui/window_shell.cpp:814
+msgid "Fit Page"
+msgstr ""
+
+#: src/ui/window_shell.cpp:815
+msgid "Previous page (Page Up)"
+msgstr ""
+
+#: src/ui/window_shell.cpp:816
+msgid "Next page (Page Down)"
+msgstr ""
+
+#: src/ui/window_shell.cpp:817
+msgid "Zoom out (Ctrl+scroll)"
+msgstr ""
+
+#: src/ui/window_shell.cpp:818
+msgid "Zoom in (Ctrl+scroll)"
+msgstr ""
+
+#: src/ui/window_shell.cpp:857
+msgid "Go to page"
+msgstr ""
+
+#: src/ui/window_shell.cpp:1006
+msgid "Save changes (Ctrl+S)"
+msgstr ""
+
+#: src/ui/window_shell.cpp:1050
+msgid "Open a document in a new tab (Ctrl+O)"
+msgstr ""
+
+#: src/ui/window_shell.cpp:1079
+msgid "Search..."
+msgstr ""
+
+#: src/ui/window_shell.cpp:1090
+msgid "Case sensitive"
+msgstr ""
+
+#: src/ui/window_shell.cpp:1098
+msgid "Regular expression"
+msgstr ""
+
+#: src/ui/window_shell.cpp:1109
+msgid "Whole word"
+msgstr ""
+
+#: src/ui/window_shell.cpp:1119
+msgid "Ignore accents"
+msgstr ""
+
+#: src/ui/window_shell.cpp:1123
+msgid "Notes"
+msgstr ""
+
+#: src/ui/window_shell.cpp:1126
+msgid "Also search the text of notes and text boxes"
+msgstr ""
+
+#: src/ui/window_shell.cpp:1129
+msgid "Forms"
+msgstr ""
+
+#: src/ui/window_shell.cpp:1132
+msgid "Also search the values of form fields"
+msgstr ""
+
+#: src/ui/window_shell.cpp:1142
+msgid "Previous result (Ctrl+Shift+G)"
+msgstr ""
+
+#: src/ui/window_shell.cpp:1143
+msgid "Next result (Ctrl+G)"
+msgstr ""
+
+#: src/ui/window_shell.cpp:1147
+msgid "Close search (Esc)"
+msgstr ""
+
+#: src/ui/window_shell.cpp:1239
+msgid "Previous background"
+msgstr ""
+
+#: src/ui/window_shell.cpp:1240
+msgid "Next background"
+msgstr ""
+
+#: src/ui/toc_panel.cpp:92
+msgid "Expand/collapse"
+msgstr ""
+
+#: src/ui/toc_panel.cpp:298
+msgid "Outline"
+msgstr ""
+
+#: src/ui/toc_panel.cpp:302
+msgid "Close the outline"
+msgstr ""
+
+#: src/ui/toc_panel.cpp:311
+msgid "This document has no outline."
+msgstr ""
+
+#: src/ui/app_menus.cpp:86
+msgid "Open..."
+msgstr ""
+
+#: src/ui/app_menus.cpp:87
+msgid "New Window"
+msgstr ""
+
+#: src/ui/app_menus.cpp:89 src/ui/window_actions.cpp:480
+msgid "Recent"
+msgstr ""
+
+#: src/ui/app_menus.cpp:91
+msgid "Save As..."
+msgstr ""
+
+#: src/ui/app_menus.cpp:92
+msgid "Close Tab"
+msgstr ""
+
+#: src/ui/app_menus.cpp:94 src/ui/window_actions.cpp:348
+msgid "Close All Tabs"
+msgstr ""
+
+#: src/ui/app_menus.cpp:96
+msgid "Quit"
+msgstr ""
+
+#: src/ui/app_menus.cpp:146
+msgid "File"
+msgstr ""
+
+#: src/ui/app_menus.cpp:160
+msgid "Print"
+msgstr ""
+
+#: src/ui/app_menus.cpp:167
+msgid "Fullscreen"
+msgstr ""
+
+#: src/ui/app_menus.cpp:177 src/ui/window_actions.cpp:349
+msgid "Move to New Window"
+msgstr ""
+
+#: src/ui/app_menus.cpp:184
+msgid "Open Containing Folder"
+msgstr ""
+
+#: src/ui/app_menus.cpp:194
+msgid "Continuous Mode"
+msgstr ""
+
+#: src/ui/app_menus.cpp:205
+msgid "Rotate Left"
+msgstr ""
+
+#: src/ui/app_menus.cpp:206
+msgid "Rotate Right"
+msgstr ""
+
+#: src/ui/app_menus.cpp:217
+msgid "Document Properties"
+msgstr ""
+
+#: src/ui/app_menus.cpp:270
+msgid "Open PDF Source"
+msgstr ""
+
+#: src/ui/app_menus.cpp:277 src/dialogs/optimize_dialog.cpp:397
+msgid "Optimize PDF"
+msgstr ""
+
+#: src/ui/app_menus.cpp:284 src/dialogs/settings_dialog.cpp:1230
+msgid "Settings"
+msgstr ""
+
+#: src/ui/app_menus.cpp:300 src/ui/window_actions.cpp:886
+msgid "Keyboard Shortcuts"
+msgstr ""
+
+#: src/ui/app_menus.cpp:301 src/ui/window_actions.cpp:690
+msgid "About Montecristo"
+msgstr ""
+
+#: src/ui/app_menus.cpp:313 src/ui/window_actions.cpp:651
+#: src/ui/window_actions.cpp:799
+msgid "New version available"
+msgstr ""
+
+#: src/ui/toolbar.cpp:44
+msgid "Protect document (set/change/remove password)"
+msgstr ""
+
+#: src/ui/toolbar.cpp:52
+msgid "Annotations (pen, highlighter) - Ctrl+Shift+A"
+msgstr ""
+
+#: src/ui/toolbar.cpp:64
+msgid "Search the document (Ctrl+F)"
+msgstr ""
+
+#: src/ui/toolbar.cpp:74
+msgid "Organize pages (rotate, delete, reorder, merge, export)"
+msgstr ""
+
+#: src/dialogs/settings_dialog.cpp:629
+msgid "Some documents have unsaved changes"
+msgstr ""
+
+#: src/dialogs/settings_dialog.cpp:630
+msgid "Save or close them, then restart."
+msgstr ""
+
+#: src/dialogs/settings_dialog.cpp:662 src/dialogs/settings_dialog.cpp:893
+msgid "System default"
+msgstr ""
+
+#: src/dialogs/settings_dialog.cpp:666
+msgid "Language"
+msgstr ""
+
+#: src/dialogs/settings_dialog.cpp:667
+msgid "Restart Now"
+msgstr ""
+
+#: src/dialogs/settings_dialog.cpp:670
+msgid "The new language applies after a restart."
+msgstr ""
+
+#: src/dialogs/settings_dialog.cpp:672
+msgid "Open documents reopen where you are now."
+msgstr ""
+
+#: src/dialogs/settings_dialog.cpp:674
+msgid "Open documents are opened again."
+msgstr ""
+
+#: src/dialogs/settings_dialog.cpp:679
+msgid "Opening documents"
+msgstr ""
+
+#: src/dialogs/settings_dialog.cpp:680
+msgid "Fit width"
+msgstr ""
+
+#: src/dialogs/settings_dialog.cpp:680
+msgid "Fit page"
+msgstr ""
+
+#: src/dialogs/settings_dialog.cpp:681
+msgid "Zoom"
+msgstr ""
+
+#: src/dialogs/settings_dialog.cpp:683
+msgid "Documents you have already opened reopen where you left them."
+msgstr ""
+
+#: src/dialogs/settings_dialog.cpp:688
+msgid "Continuous"
+msgstr ""
+
+#: src/dialogs/settings_dialog.cpp:688
+msgid "Single page"
+msgstr ""
+
+#: src/dialogs/settings_dialog.cpp:689
+msgid "Page layout"
+msgstr ""
+
+#: src/dialogs/settings_dialog.cpp:695
+msgid "Saving and memory"
+msgstr ""
+
+#: src/dialogs/settings_dialog.cpp:696
+msgid "Rewrite the file if saving fails"
+msgstr ""
+
+#: src/dialogs/settings_dialog.cpp:697
+msgid ""
+"When a file can't be updated in place, a full copy replaces it. If that "
+"fails too, you are asked where to save."
+msgstr ""
+
+#: src/dialogs/settings_dialog.cpp:700
+msgid "Save memory on long documents"
+msgstr ""
+
+#: src/dialogs/settings_dialog.cpp:701
+msgid ""
+"Frees pages you have scrolled past. Uses far less memory; going back renders "
+"them again."
+msgstr ""
+
+#: src/dialogs/settings_dialog.cpp:775
+msgid "Choose..."
+msgstr ""
+
+#: src/dialogs/settings_dialog.cpp:830
+msgid "Background image"
+msgstr ""
+
+#: src/dialogs/settings_dialog.cpp:832 src/dialogs/optimize_dialog.cpp:463
+#: src/tools/annot_bar.cpp:523
+msgid "Images"
+msgstr ""
+
+#: src/dialogs/settings_dialog.cpp:852
+msgid "Document background"
+msgstr ""
+
+#: src/dialogs/settings_dialog.cpp:853
+msgid "Theme default"
+msgstr ""
+
+#: src/dialogs/settings_dialog.cpp:853 src/dialogs/settings_dialog.cpp:866
+#: src/dialogs/settings_dialog.cpp:909 src/tools/annot_bar.cpp:259
+#: src/ui/markup_style_bar.cpp:389 src/ui/markup_style_bar.cpp:397
+#: src/dialogs/watermark_dialog.cpp:246
+msgid "Color"
+msgstr ""
+
+#: src/dialogs/settings_dialog.cpp:853 src/dialogs/settings_dialog.cpp:874
+msgid "Image"
+msgstr ""
+
+#: src/dialogs/settings_dialog.cpp:854
+msgid "Background"
+msgstr ""
+
+#: src/dialogs/settings_dialog.cpp:855
+msgid "What you see around and between the pages."
+msgstr ""
+
+#: src/dialogs/settings_dialog.cpp:861
+msgid "Background color"
+msgstr ""
+
+#: src/dialogs/settings_dialog.cpp:877
+msgid "Fill"
+msgstr ""
+
+#: src/dialogs/settings_dialog.cpp:877
+msgid "Tile"
+msgstr ""
+
+#: src/dialogs/settings_dialog.cpp:877
+msgid "Center"
+msgstr ""
+
+#: src/dialogs/settings_dialog.cpp:878
+msgid "Image placement"
+msgstr ""
+
+#: src/dialogs/settings_dialog.cpp:880
+msgid "Parallax"
+msgstr ""
+
+#: src/dialogs/settings_dialog.cpp:881
+msgid "The image follows the scrolling, but only slightly."
+msgstr ""
+
+#: src/dialogs/settings_dialog.cpp:893 src/render3d/gl3d.cpp:4805
+msgid "Light"
+msgstr ""
+
+#: src/dialogs/settings_dialog.cpp:893
+msgid "Dark"
+msgstr ""
+
+#: src/dialogs/settings_dialog.cpp:894
+msgid "Theme"
+msgstr ""
+
+#: src/dialogs/settings_dialog.cpp:895
+msgid "Animate the mountain"
+msgstr ""
+
+#: src/dialogs/settings_dialog.cpp:896
+msgid ""
+"On the start page and in the About window. It slows down or stops by itself "
+"when the computer is busy or saving power."
+msgstr ""
+
+#: src/dialogs/settings_dialog.cpp:902
+msgid "Text selection"
+msgstr ""
+
+#: src/dialogs/settings_dialog.cpp:904
+msgid "Selection color"
+msgstr ""
+
+#: src/dialogs/settings_dialog.cpp:914
+msgid "Corner radius (px)"
+msgstr ""
+
+#: src/dialogs/settings_dialog.cpp:916
+msgid "Page spacing"
+msgstr ""
+
+#: src/dialogs/settings_dialog.cpp:920
+msgid "Horizontal (px)"
+msgstr ""
+
+#: src/dialogs/settings_dialog.cpp:920
+msgid "Between the two pages side by side in dual mode."
+msgstr ""
+
+#: src/dialogs/settings_dialog.cpp:924
+msgid "Vertical (px)"
+msgstr ""
+
+#: src/dialogs/settings_dialog.cpp:924
+msgid "Between one page (or pair of pages) and the next."
+msgstr ""
+
+#: src/dialogs/settings_dialog.cpp:941
+msgid "Deleted"
+msgstr ""
+
+#: src/dialogs/settings_dialog.cpp:948
+msgid "Delete the document history?"
+msgstr ""
+
+#: src/dialogs/settings_dialog.cpp:950
+msgid ""
+"Clears the recent files and the saved position of every document. The "
+"documents themselves are not touched."
+msgstr ""
+
+#: src/dialogs/settings_dialog.cpp:952 src/model/tab_annotations.cpp:4851
+#: src/model/organize_ops.cpp:1594
+msgid "Delete"
+msgstr ""
+
+#: src/dialogs/settings_dialog.cpp:987 src/dialogs/settings_dialog.cpp:1112
+msgid "Delete..."
+msgstr ""
+
+#: src/dialogs/settings_dialog.cpp:993
+msgid "Stop remembering documents?"
+msgstr ""
+
+#: src/dialogs/settings_dialog.cpp:995
+msgid ""
+"The recent files and the saved position of every document are deleted now."
+msgstr ""
+
+#: src/dialogs/settings_dialog.cpp:996
+msgid "Turn off"
+msgstr ""
+
+#: src/dialogs/settings_dialog.cpp:1012
+msgid "Protected Mode"
+msgstr ""
+
+#: src/dialogs/settings_dialog.cpp:1014
+msgid ""
+"New documents open with links, form fields, annotations and 3D models "
+"inactive, so nothing opens by accident. Turn it off for one document from "
+"the bar above it."
+msgstr ""
+
+#: src/dialogs/settings_dialog.cpp:1017
+msgid ""
+"New documents open with links, form fields and annotations inactive, so "
+"nothing opens by accident. Turn it off for one document from the bar above "
+"it."
+msgstr ""
+
+#: src/dialogs/settings_dialog.cpp:1023
+msgid "Undercover"
+msgstr ""
+
+#: src/dialogs/settings_dialog.cpp:1024
+msgid ""
+"New documents open blurred and darkened except around the pointer, so people "
+"nearby can't read them. Turn it off for one document from the Protect bar."
+msgstr ""
+
+#: src/dialogs/settings_dialog.cpp:1030
+msgid "Run JavaScript in forms"
+msgstr ""
+
+#: src/dialogs/settings_dialog.cpp:1031
+msgid ""
+"Lets form fields calculate totals and check or format values. Scripts can "
+"only read and write fields of the same document."
+msgstr ""
+
+#: src/dialogs/settings_dialog.cpp:1040 src/dialogs/settings_dialog.cpp:1063
+msgid "Check digital signatures"
+msgstr ""
+
+#: src/dialogs/settings_dialog.cpp:1041
+msgid ""
+"When a PDF is opened, checks that signed content is unchanged and who signed "
+"it. Signers are trusted if their certificate authority is on the EU trusted "
+"list built into the app, or if their certificate is in the trusted "
+"certificates folder. Revocation is checked with the evidence the document "
+"carries, and online only if enabled below."
+msgstr ""
+
+#: src/dialogs/settings_dialog.cpp:1047
+msgid "Check signatures online"
+msgstr ""
+
+#: src/dialogs/settings_dialog.cpp:1048
+msgid ""
+"For certificates whose revocation evidence is not in the document, asks the "
+"certificate authority that issued them (OCSP, or its revocation list). The "
+"authority receives your IP address and which certificate is being checked. "
+"Off: no certificate authority is contacted."
+msgstr ""
+
+#: src/dialogs/settings_dialog.cpp:1052
+msgid "Check online automatically"
+msgstr ""
+
+#: src/dialogs/settings_dialog.cpp:1053
+msgid ""
+"On: every time signatures are checked. Off: only when you click \"Check "
+"online\" in the Protect bar."
+msgstr ""
+
+#: src/dialogs/settings_dialog.cpp:1057
+msgid "Check for new versions"
+msgstr ""
+
+#: src/dialogs/settings_dialog.cpp:1058
+msgid ""
+"Each time the app starts, asks the Montecristo website whether a newer "
+"version exists. The website sees your IP address, your operating system and "
+"the version of the app. Nothing is downloaded or installed. Off: it asks "
+"only when you click \"Check for updates\" in About."
+msgstr ""
+
+#: src/dialogs/settings_dialog.cpp:1064
+msgid ""
+"When a PDF is opened, checks that signed content is unchanged and who signed "
+"it. Signers are trusted if their certificate authority is on the EU trusted "
+"list built into the app, or if their certificate is in the trusted "
+"certificates folder. The app never goes online: revocation is checked only "
+"with the evidence the document carries."
+msgstr ""
+
+#: src/dialogs/settings_dialog.cpp:1075
+msgid "Links"
+msgstr ""
+
+#: src/dialogs/settings_dialog.cpp:1076
+msgid "Follow links within the document"
+msgstr ""
+
+#: src/dialogs/settings_dialog.cpp:1077
+msgid "Table of contents, cross-references, notes."
+msgstr ""
+
+#: src/dialogs/settings_dialog.cpp:1080
+msgid "Open other documents"
+msgstr ""
+
+#: src/dialogs/settings_dialog.cpp:1081
+msgid "In a new tab, at the page the link points to."
+msgstr ""
+
+#: src/dialogs/settings_dialog.cpp:1083
+msgid "Open linked files"
+msgstr ""
+
+#: src/dialogs/settings_dialog.cpp:1084
+msgid "Only formats this app can display. Programs and scripts are never run."
+msgstr ""
+
+#: src/dialogs/settings_dialog.cpp:1086
+msgid "Open other formats with the system's program"
+msgstr ""
+
+#: src/dialogs/settings_dialog.cpp:1087
+msgid "Spreadsheets, archives and other files this app can't display."
+msgstr ""
+
+#: src/dialogs/settings_dialog.cpp:1089
+msgid "Let links open a new window"
+msgstr ""
+
+#: src/dialogs/settings_dialog.cpp:1090
+msgid "Otherwise the document opens in a new tab."
+msgstr ""
+
+#: src/dialogs/settings_dialog.cpp:1092
+msgid "Open web and email addresses"
+msgstr ""
+
+#: src/dialogs/settings_dialog.cpp:1093
+msgid "In the default browser or mail app."
+msgstr ""
+
+#: src/dialogs/settings_dialog.cpp:1095
+msgid "Ask before opening anything outside the document"
+msgstr ""
+
+#: src/dialogs/settings_dialog.cpp:1096
+msgid "Shows the file or address and waits for your OK."
+msgstr ""
+
+#: src/dialogs/settings_dialog.cpp:1103
+msgid "History"
+msgstr ""
+
+#: src/dialogs/settings_dialog.cpp:1107
+msgid "Remember opened documents"
+msgstr ""
+
+#: src/dialogs/settings_dialog.cpp:1108
+msgid ""
+"Recent files and where you left off in each one, kept only on this computer."
+msgstr ""
+
+#: src/dialogs/settings_dialog.cpp:1116
+msgid "Delete the document history"
+msgstr ""
+
+#: src/dialogs/settings_dialog.cpp:1156
+msgid "Restore the default settings?"
+msgstr ""
+
+#: src/dialogs/settings_dialog.cpp:1159
+msgid ""
+"Every setting goes back to its initial value. The document history is kept."
+msgstr ""
+
+#: src/dialogs/settings_dialog.cpp:1161
+msgid "Every setting goes back to its initial value."
+msgstr ""
+
+#: src/dialogs/settings_dialog.cpp:1164
+msgid "Restore"
+msgstr ""
+
+#: src/dialogs/settings_dialog.cpp:1188
+msgid "General"
+msgstr ""
+
+#: src/dialogs/settings_dialog.cpp:1189
+msgid "Appearance"
+msgstr ""
+
+#: src/dialogs/settings_dialog.cpp:1190
+msgid "Security"
+msgstr ""
+
+#: src/dialogs/settings_dialog.cpp:1199
+msgid "Restore Defaults"
+msgstr ""
+
+#: src/dialogs/metadata_dialog.cpp:33
+msgid "Properties"
+msgstr ""
+
+#: src/dialogs/metadata_dialog.cpp:146
+#, c-format
+msgid "%s (first page; the document has pages of different sizes)"
+msgstr ""
+
+#: src/dialogs/metadata_dialog.cpp:150
+msgid "Page size"
+msgstr ""
+
+#: src/dialogs/metadata_dialog.cpp:151
+msgid "Number of pages"
+msgstr ""
+
+#: src/dialogs/metadata_dialog.cpp:168
+msgid "File name"
+msgstr ""
+
+#: src/dialogs/metadata_dialog.cpp:180
+msgid "Path"
+msgstr ""
+
+#: src/dialogs/metadata_dialog.cpp:194
+msgid "File size"
+msgstr ""
+
+#: src/dialogs/metadata_dialog.cpp:194
+#, c-format
+msgid "%s (%s bytes)"
+msgstr ""
+
+#: src/dialogs/metadata_dialog.cpp:213
+#, c-format
+msgid "0x%08x (ECMA-363, unrecognized)"
+msgstr ""
+
+#: src/dialogs/metadata_dialog.cpp:220 src/model/organize_ops.cpp:1235
+msgid "Format"
+msgstr ""
+
+#: src/dialogs/metadata_dialog.cpp:221
+msgid "Page"
+msgstr ""
+
+#: src/dialogs/metadata_dialog.cpp:222
+msgid "Stream size"
+msgstr ""
+
+#: src/dialogs/metadata_dialog.cpp:228
+msgid "Format version"
+msgstr ""
+
+#: src/dialogs/metadata_dialog.cpp:229
+msgid "Size declared in header"
+msgstr ""
+
+#: src/dialogs/metadata_dialog.cpp:233
+msgid "Status"
+msgstr ""
+
+#: src/dialogs/metadata_dialog.cpp:233
+#, c-format
+msgid "Not readable - %s"
+msgstr ""
+
+#: src/dialogs/metadata_dialog.cpp:235 src/render3d/gl3d.cpp:4777
+msgid "Vertices"
+msgstr ""
+
+#: src/dialogs/metadata_dialog.cpp:236 src/render3d/gl3d.cpp:4107
+msgid "Triangles"
+msgstr ""
+
+#: src/dialogs/metadata_dialog.cpp:237
+msgid "Default view"
+msgstr ""
+
+#: src/dialogs/metadata_dialog.cpp:237 src/worker/worker_extract.cpp:404
+#: src/worker/worker_extract.cpp:415
+msgid "Yes"
+msgstr ""
+
+#: src/dialogs/metadata_dialog.cpp:237 src/worker/worker_extract.cpp:404
+#: src/worker/worker_extract.cpp:415
+msgid "No"
+msgstr ""
+
+#: src/dialogs/metadata_dialog.cpp:239 src/model/tab_annotations.cpp:4324
+msgid "Note"
+msgstr ""
+
+#: src/dialogs/metadata_dialog.cpp:240
+#, c-format
+msgid ""
+"%u mesh uses a proprietary U3D extension: only its vertices are shown, as "
+"points"
+msgid_plural ""
+"%u meshes use a proprietary U3D extension: only their vertices are shown, as "
+"points"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/dialogs/metadata_dialog.cpp:245
+msgid "Minimum reading version (ISO 14739-1)"
+msgstr ""
+
+#: src/dialogs/metadata_dialog.cpp:246
+msgid "Authoring version (ISO 14739-1)"
+msgstr ""
+
+#: src/dialogs/metadata_dialog.cpp:247
+msgid "File structure"
+msgstr ""
+
+#: src/dialogs/metadata_dialog.cpp:248
+msgid "Colors defined"
+msgstr ""
+
+#: src/dialogs/metadata_dialog.cpp:249
+msgid "Materials defined"
+msgstr ""
+
+#: src/dialogs/metadata_dialog.cpp:250
+msgid "Styles defined"
+msgstr ""
+
+#: src/dialogs/metadata_dialog.cpp:252
+msgid "Model unit"
+msgstr ""
+
+#: src/dialogs/metadata_dialog.cpp:252
+#, c-format
+msgid "%g mm per unit"
+msgstr ""
+
+#: src/dialogs/metadata_dialog.cpp:254
+msgid "Faces from exact geometry"
+msgstr ""
+
+#: src/dialogs/metadata_dialog.cpp:255
+#, c-format
+msgid "%u drawn, %u skipped"
+msgstr ""
+
+#: src/dialogs/metadata_dialog.cpp:257
+msgid "Exact solids not readable"
+msgstr ""
+
+#: src/dialogs/metadata_dialog.cpp:290
+#, c-format
+msgid "3D Model %d of %d"
+msgstr ""
+
+#: src/dialogs/metadata_dialog.cpp:320
+msgid "3D models in the document"
+msgstr ""
+
+#: src/dialogs/metadata_dialog.cpp:328
+msgid "Previous model"
+msgstr ""
+
+#: src/dialogs/metadata_dialog.cpp:329
+msgid "Next model"
+msgstr ""
+
+#: src/dialogs/metadata_dialog.cpp:387
+msgid "No metadata available for this document."
+msgstr ""
+
+#: src/dialogs/exif_dialog.cpp:63
+msgid "Image Exif Data"
+msgstr ""
+
+#: src/dialogs/exif_dialog.cpp:82
+msgid "No Exif data available for this image."
+msgstr ""
+
+#: src/dialogs/performance_dialog.cpp:50
+msgid "Document"
+msgstr ""
+
+#: src/dialogs/performance_dialog.cpp:51
+msgid "Memory"
+msgstr ""
+
+#: src/dialogs/performance_dialog.cpp:52
+msgid "Rendered pages"
+msgstr ""
+
+#: src/dialogs/performance_dialog.cpp:57
+msgid "No tabs open."
+msgstr ""
+
+#: src/dialogs/performance_dialog.cpp:109
+msgid "Close this tab"
+msgstr ""
+
+#: src/dialogs/optimize_dialog.cpp:141 src/cli/optimize_cli.cpp:274
+#, c-format
+msgid ""
+"Estimated size: about %s (between %s and %s, depending on what the pages "
+"contain)."
+msgstr ""
+
+#: src/dialogs/optimize_dialog.cpp:249
+msgid ""
+"Make safe: all attachments and active content, and the JBIG2 and JPEG 2000 "
+"conversion (under Images). It does not certify that the file is harmless."
+msgstr ""
+
+#: src/dialogs/optimize_dialog.cpp:251
+msgid ""
+"Anonymize: properties, metadata, comment authors, thumbnails and all "
+"attached files. Text and images on the pages are not changed."
+msgstr ""
+
+#: src/dialogs/optimize_dialog.cpp:253
+msgid ""
+"Reduce size: cleanup, reduced fonts, medium quality images, no thumbnails or "
+"private program data."
+msgstr ""
+
+#: src/dialogs/optimize_dialog.cpp:254
+msgid ""
+"Lock content: pages become images, without scripts or attached files. Text, "
+"links and form fields are lost."
+msgstr ""
+
+#: src/dialogs/optimize_dialog.cpp:307
+msgid "Replace the original file?"
+msgstr ""
+
+#: src/dialogs/optimize_dialog.cpp:313
+msgid ""
+"The pages become images: text, links, form fields and annotations are lost "
+"for good."
+msgstr ""
+
+#: src/dialogs/optimize_dialog.cpp:314
+msgid ""
+"The optimization cannot be undone: removed content and downsampled images "
+"are lost for good. To keep the original, save a copy instead."
+msgstr ""
+
+#: src/dialogs/optimize_dialog.cpp:321 src/model/organize_ops.cpp:1128
+msgid "Replace"
+msgstr ""
+
+#: src/dialogs/optimize_dialog.cpp:351
+msgid "Optimization failed: the destination must be a local file."
+msgstr ""
+
+#: src/dialogs/optimize_dialog.cpp:352
+msgid ""
+"Optimization failed: the destination is a file open in Montecristo. Choose "
+"another name."
+msgstr ""
+
+#: src/dialogs/optimize_dialog.cpp:366
+msgid "Save optimized copy"
+msgstr ""
+
+#: src/dialogs/optimize_dialog.cpp:375
+#, c-format
+msgid "%s-optimized.pdf"
+msgstr ""
+
+#: src/dialogs/optimize_dialog.cpp:423
+#, c-format
+msgid "%s — %s."
+msgstr ""
+
+#: src/dialogs/optimize_dialog.cpp:432
+msgid "Make safe"
+msgstr ""
+
+#: src/dialogs/optimize_dialog.cpp:432
+msgid "Anonymize"
+msgstr ""
+
+#: src/dialogs/optimize_dialog.cpp:432
+msgid "Reduce size"
+msgstr ""
+
+#: src/dialogs/optimize_dialog.cpp:432
+msgid "Lock content"
+msgstr ""
+
+#: src/dialogs/optimize_dialog.cpp:457
+msgid "Cleanup and compression"
+msgstr ""
+
+#: src/dialogs/optimize_dialog.cpp:458
+msgid "Remove unused and duplicate objects"
+msgstr ""
+
+#: src/dialogs/optimize_dialog.cpp:459
+msgid "Compress streams"
+msgstr ""
+
+#: src/dialogs/optimize_dialog.cpp:460
+msgid "Pack small objects into object streams"
+msgstr ""
+
+#: src/dialogs/optimize_dialog.cpp:461
+msgid "Rewrite page contents in a clean form"
+msgstr ""
+
+#: src/dialogs/optimize_dialog.cpp:464
+msgid "Downsample and recompress images (lossy)"
+msgstr ""
+
+#: src/dialogs/optimize_dialog.cpp:465 src/dialogs/optimize_dialog.cpp:515
+msgid "High (300 dpi, JPEG 85)"
+msgstr ""
+
+#: src/dialogs/optimize_dialog.cpp:465 src/dialogs/optimize_dialog.cpp:515
+msgid "Medium (150 dpi, JPEG 75)"
+msgstr ""
+
+#: src/dialogs/optimize_dialog.cpp:466 src/dialogs/optimize_dialog.cpp:516
+msgid "Low (96 dpi, JPEG 60)"
+msgstr ""
+
+#: src/dialogs/optimize_dialog.cpp:476
+msgid "Convert JBIG2 and JPEG 2000 images to a simpler format (larger file)"
+msgstr ""
+
+#: src/dialogs/optimize_dialog.cpp:479
+msgid "Fonts"
+msgstr ""
+
+#: src/dialogs/optimize_dialog.cpp:480
+msgid "Keep only the characters used in embedded fonts"
+msgstr ""
+
+#: src/dialogs/optimize_dialog.cpp:482
+msgid "Remove from the document"
+msgstr ""
+
+#: src/dialogs/optimize_dialog.cpp:483
+msgid "Document properties (title, author, programs, dates)"
+msgstr ""
+
+#: src/dialogs/optimize_dialog.cpp:484
+msgid "XMP metadata (removing them loses PDF/A conformance)"
+msgstr ""
+
+#: src/dialogs/optimize_dialog.cpp:485
+msgid "Image metadata (EXIF, XMP)"
+msgstr ""
+
+#: src/dialogs/optimize_dialog.cpp:486
+msgid "Authors and dates of comments"
+msgstr ""
+
+#: src/dialogs/optimize_dialog.cpp:487
+msgid "Private program data and metadata of single objects"
+msgstr ""
+
+#: src/dialogs/optimize_dialog.cpp:488
+msgid "Page thumbnails"
+msgstr ""
+
+#: src/dialogs/optimize_dialog.cpp:489
+msgid "Tag structure (accessibility)"
+msgstr ""
+
+#: src/dialogs/optimize_dialog.cpp:492
+msgid "Remove attachments and active content"
+msgstr ""
+
+#: src/dialogs/optimize_dialog.cpp:494
+msgid "Attached files"
+msgstr ""
+
+#: src/dialogs/optimize_dialog.cpp:495
+msgid "Document attachment list"
+msgstr ""
+
+#: src/dialogs/optimize_dialog.cpp:496
+msgid "Attachments placed on pages"
+msgstr ""
+
+#: src/dialogs/optimize_dialog.cpp:497
+msgid "Files associated with pages and objects"
+msgstr ""
+
+#: src/dialogs/optimize_dialog.cpp:499
+msgid "Scripts and dynamic forms"
+msgstr ""
+
+#: src/dialogs/optimize_dialog.cpp:500
+msgid "JavaScript (including form calculations)"
+msgstr ""
+
+#: src/dialogs/optimize_dialog.cpp:501
+msgid "XFA data, even if the form becomes empty"
+msgstr ""
+
+#: src/dialogs/optimize_dialog.cpp:503
+msgid "Links and actions"
+msgstr ""
+
+#: src/dialogs/optimize_dialog.cpp:504
+msgid "Web and email addresses"
+msgstr ""
+
+#: src/dialogs/optimize_dialog.cpp:505
+msgid "Opening programs and files"
+msgstr ""
+
+#: src/dialogs/optimize_dialog.cpp:506
+msgid "Sending and importing form data"
+msgstr ""
+
+#: src/dialogs/optimize_dialog.cpp:507
+msgid "Links to other documents"
+msgstr ""
+
+#: src/dialogs/optimize_dialog.cpp:508
+msgid "Links to attached documents"
+msgstr ""
+
+#: src/dialogs/optimize_dialog.cpp:509
+msgid "Multimedia and RichMedia content"
+msgstr ""
+
+#: src/dialogs/optimize_dialog.cpp:513 src/dialogs/optimize_dialog.cpp:514
+msgid "Convert pages to images"
+msgstr ""
+
+#: src/dialogs/optimize_dialog.cpp:523
+msgid ""
+"Each page becomes a single image with its annotations and form fields merged "
+"into it. Afterwards the text can no longer be selected, copied or searched, "
+"links and form fields stop working, and annotations can no longer be edited. "
+"Bookmarks are kept. Unused objects are always removed, so the old content "
+"does not stay in the file."
+msgstr ""
+
+#: src/dialogs/optimize_dialog.cpp:549
+msgid "Save or discard the changes to this document first."
+msgstr ""
+
+#: src/dialogs/optimize_dialog.cpp:564
+msgid "Replace Original"
+msgstr ""
+
+#: src/dialogs/optimize_dialog.cpp:567
+msgid "Save Copy..."
+msgstr ""
+
+#: src/tools/search_engine.cpp:22
+msgid "no results"
+msgstr ""
+
+#: src/tools/search_engine.cpp:22
+msgid "searching..."
+msgstr ""
+
+#: src/tools/search_engine.cpp:24
+#, c-format
+msgid "%d results"
+msgstr ""
+
+#: src/worker/pdfengine_worker.cpp:449
+msgid "no page could be recovered, even after repairing the document structure"
+msgstr ""
+
+#: src/worker/pdfengine_worker.cpp:450 src/worker/worker_annots.cpp:658
+msgid "the document has no readable pages: its structure is damaged"
+msgstr ""
+
+#: src/worker/pdfengine_worker.cpp:643
+msgid ""
+"unable to write a copy in the same folder as the original file (permissions?)"
+msgstr ""
+
+#: src/worker/pdfengine_worker.cpp:687
+msgid "unable to replace the original file (folder permissions?)"
+msgstr ""
+
+#: src/worker/worker_links.cpp:415
+msgid "(untitled)"
+msgstr ""
+
+#: src/worker/worker_annots.cpp:641 src/worker/worker_source.cpp:108
+#: src/worker/worker_source.cpp:392 src/worker/worker_doc_ops.cpp:65
+#: src/worker/worker_doc_ops.cpp:458
+msgid "document no longer open"
+msgstr ""
+
+#: src/worker/worker_annots.cpp:648
+msgid "this format does not support PDF annotations"
+msgstr ""
+
+#: src/worker/worker_annots.cpp:944 src/worker/worker_annots.cpp:981
+msgid ""
+"this PDF has a damaged structure, repaired on open, and cannot be updated in "
+"place. Use \"Save As...\" to write an intact copy."
+msgstr ""
+
+#: src/worker/worker_annots.cpp:954 src/worker/worker_source.cpp:452
+msgid ""
+"this document was already saved and has not been reloaded: saving it again "
+"in place would damage the file. Close and reopen it, then save again."
+msgstr ""
+
+#: src/worker/worker_annots.cpp:1007
+msgid "no annotation to embed into the document content"
+msgstr ""
+
+#: src/worker/worker_annots.cpp:1021
+msgid "no changes were written to the PDF"
+msgstr ""
+
+#: src/worker/worker_render.cpp:143 src/worker/worker_render.cpp:311
+msgid "Document not open"
+msgstr ""
+
+#: src/worker/worker_search.cpp:139
+#, c-format
+msgid "invalid regular expression: %s"
+msgstr ""
+
+#: src/worker/worker_extract.cpp:159 src/worker/worker_extract.cpp:247
+msgid "Image not found"
+msgstr ""
+
+#: src/worker/worker_extract.cpp:220
+msgid "Width"
+msgstr ""
+
+#: src/worker/worker_extract.cpp:222
+msgid "Height"
+msgstr ""
+
+#: src/worker/worker_extract.cpp:227 src/model/organize_ops.cpp:1249
+msgid "Resolution"
+msgstr ""
+
+#: src/worker/worker_extract.cpp:230
+msgid "Bits per component"
+msgstr ""
+
+#: src/worker/worker_extract.cpp:241
+msgid "Exif data"
+msgstr ""
+
+#: src/worker/worker_extract.cpp:243
+msgid "No Exif data embedded in this image"
+msgstr ""
+
+#: src/worker/worker_extract.cpp:244
+msgid "No Exif data available (the image is not in JPEG format)"
+msgstr ""
+
+#: src/worker/worker_extract.cpp:364
+msgid "PDF version"
+msgstr ""
+
+#: src/worker/worker_extract.cpp:393
+msgid "None"
+msgstr ""
+
+#: src/worker/worker_extract.cpp:396
+msgid "PDF conformance"
+msgstr ""
+
+#: src/worker/worker_extract.cpp:403
+msgid "Tagged PDF"
+msgstr ""
+
+#: src/worker/worker_extract.cpp:414
+msgid "Fast Web View"
+msgstr ""
+
+#: src/worker/worker_source.cpp:110
+msgid "this format has no PDF source to show"
+msgstr ""
+
+#: src/worker/worker_source.cpp:196
+#, c-format
+msgid "unable to show object %d (%s) - read-only, excluded from saving\n"
+msgstr ""
+
+#: src/worker/worker_source.cpp:245
+#, c-format
+msgid "content over %zu MB not shown - read-only\n"
+msgstr ""
+
+#: src/worker/worker_source.cpp:248
+#, c-format
+msgid "binary or non-text content not shown (%zu bytes) - read-only\n"
+msgstr ""
+
+#: src/worker/worker_source.cpp:267
+#, c-format
+msgid ""
+"dump truncated: text over %zu MB, remaining objects not shown - read-only\n"
+msgstr ""
+
+#: src/worker/worker_source.cpp:278
+msgid "not enough memory to show the PDF source"
+msgstr ""
+
+#: src/worker/worker_source.cpp:340
+#, c-format
+msgid "no readable PDF object in this document (xref_len=%d).\n"
+msgstr ""
+
+#: src/worker/worker_source.cpp:394
+msgid "this format does not support saving the source"
+msgstr ""
+
+#: src/worker/worker_source.cpp:415
+#, c-format
+msgid "object %d is not a valid PDF dictionary/array - no changes saved"
+msgstr ""
+
+#: src/worker/worker_source.cpp:446 src/worker/worker_source.cpp:470
+msgid ""
+"this PDF has a damaged structure, repaired on open, and cannot be updated in "
+"place with an incremental source save."
+msgstr ""
+
+#: src/worker/worker_doc_ops.cpp:65
+msgid "only PDF files can be optimized"
+msgstr ""
+
+#: src/worker/worker_doc_ops.cpp:86
+#, c-format
+msgid "unable to optimize the document: %s"
+msgstr ""
+
+#: src/worker/worker_doc_ops.cpp:187
+#, c-format
+msgid "unable to apply the page changes: %s"
+msgstr ""
+
+#: src/worker/worker_doc_ops.cpp:211
+#, c-format
+msgid "unable to copy the pages: %s"
+msgstr ""
+
+#: src/worker/worker_doc_ops.cpp:236
+msgid "the file is not a PDF document"
+msgstr ""
+
+#: src/worker/worker_doc_ops.cpp:243
+msgid "the document has no pages"
+msgstr ""
+
+#: src/worker/worker_doc_ops.cpp:290
+#, c-format
+msgid "unable to create the blank page: %s"
+msgstr ""
+
+#: src/worker/worker_doc_ops.cpp:323 src/worker/worker_doc_ops.cpp:341
+#, c-format
+msgid "unable to export the pages: %s"
+msgstr ""
+
+#: src/worker/worker_doc_ops.cpp:464
+msgid "this format does not support password protection"
+msgstr ""
+
+#: src/worker/worker_doc_ops.cpp:474
+msgid "the document has no file on disk"
+msgstr ""
+
+#: src/worker/worker_doc_ops.cpp:483
+#, c-format
+msgid "the password was not removed: %s"
+msgstr ""
+
+#: src/worker/worker_doc_ops.cpp:484
+#, c-format
+msgid "the password was not changed: %s"
+msgstr ""
+
+#: src/worker/sig_revisions.cpp:442
+msgid ""
+"the data of this signature (reason, date, location...) was changed after "
+"signing"
+msgstr ""
+
+#: src/worker/sig_revisions.cpp:448
+#, c-format
+msgid "document catalog: %s"
+msgstr ""
+
+#: src/worker/sig_revisions.cpp:465
+#, c-format
+msgid "name tree (/Names): %s"
+msgstr ""
+
+#: src/worker/sig_revisions.cpp:471
+msgid "page added"
+msgstr ""
+
+#: src/worker/sig_revisions.cpp:471
+msgid "page removed"
+msgstr ""
+
+#: src/worker/sig_revisions.cpp:471
+msgid "page modified"
+msgstr ""
+
+#: src/worker/sig_revisions.cpp:472
+#, c-format
+msgid "page modified: %s"
+msgstr ""
+
+#: src/worker/sig_revisions.cpp:477
+msgid "page tree: pages added, removed or reordered"
+msgstr ""
+
+#: src/worker/sig_revisions.cpp:479
+msgid "page content or resources (object added)"
+msgstr ""
+
+#: src/worker/sig_revisions.cpp:480
+msgid "page content or resources (object removed)"
+msgstr ""
+
+#: src/worker/sig_revisions.cpp:481
+msgid "page content or resources (object modified)"
+msgstr ""
+
+#: src/worker/sig_revisions.cpp:485
+msgid "list of annotations of a page"
+msgstr ""
+
+#: src/worker/sig_revisions.cpp:488
+msgid "long-term validation data (/DSS)"
+msgstr ""
+
+#: src/worker/sig_revisions.cpp:491
+msgid "document timestamp"
+msgstr ""
+
+#: src/worker/sig_revisions.cpp:494
+msgid "another signature"
+msgstr ""
+
+#: src/worker/sig_revisions.cpp:497
+#, c-format
+msgid "form (/AcroForm): %s"
+msgstr ""
+
+#: src/worker/sig_revisions.cpp:509
+msgid "field appearance or resources (object added)"
+msgstr ""
+
+#: src/worker/sig_revisions.cpp:510
+msgid "field appearance or resources (object removed)"
+msgstr ""
+
+#: src/worker/sig_revisions.cpp:511
+msgid "field appearance or resources (object modified)"
+msgstr ""
+
+#: src/worker/sig_revisions.cpp:519
+#, c-format
+msgid "signature field added \"%s\""
+msgstr ""
+
+#: src/worker/sig_revisions.cpp:519
+#, c-format
+msgid "form field added \"%s\""
+msgstr ""
+
+#: src/worker/sig_revisions.cpp:524
+#, c-format
+msgid "field \"%s\": %s"
+msgstr ""
+
+#: src/worker/sig_revisions.cpp:530
+#, c-format
+msgid "field \"%s\": %s (field locked by this signature)"
+msgstr ""
+
+#: src/worker/sig_revisions.cpp:534
+#, c-format
+msgid "form field removed \"%s\""
+msgstr ""
+
+#: src/worker/sig_revisions.cpp:538
+msgid "named appearances for annotations (/Names /AP)"
+msgstr ""
+
+#: src/worker/sig_revisions.cpp:542
+#, c-format
+msgid "annotation /%s added"
+msgstr ""
+
+#: src/worker/sig_revisions.cpp:542
+#, c-format
+msgid "annotation /%s removed"
+msgstr ""
+
+#: src/worker/sig_revisions.cpp:542
+#, c-format
+msgid "annotation /%s modified"
+msgstr ""
+
+#: src/worker/sig_revisions.cpp:543
+msgid "appearance of an annotation"
+msgstr ""
+
+#: src/worker/sig_revisions.cpp:546
+msgid "document metadata"
+msgstr ""
+
+#: src/worker/sig_revisions.cpp:549
+msgid "unused object added"
+msgstr ""
+
+#: src/worker/sig_revisions.cpp:549
+msgid "unused object removed"
+msgstr ""
+
+#: src/worker/sig_revisions.cpp:549
+msgid "unused object modified"
+msgstr ""
+
+#: src/worker/sig_revisions.cpp:552
+msgid "object with no recognized role (added)"
+msgstr ""
+
+#: src/worker/sig_revisions.cpp:553
+msgid "object with no recognized role (removed)"
+msgstr ""
+
+#: src/worker/sig_revisions.cpp:554
+msgid "object with no recognized role (modified)"
+msgstr ""
+
+#: src/worker/sig_revisions.cpp:665
+msgid "the document is damaged and was rebuilt when opened"
+msgstr ""
+
+#: src/worker/sig_revisions.cpp:670
+msgid "the signed revision does not open as a PDF on its own"
+msgstr ""
+
+#: src/worker/sig_revisions.cpp:677
+msgid "the document catalog was replaced"
+msgstr ""
+
+#: src/view/canvas_view.cpp:257
+#, c-format
+msgid "Loading 3D model... (%d s)"
+msgstr ""
+
+#: src/view/canvas_view.cpp:258
+msgid "Loading 3D model..."
+msgstr ""
+
+#: src/view/canvas_view.cpp:328
+msgid "3D Model"
+msgstr ""
+
+#: src/view/canvas_view.cpp:355
+msgid "content not available"
+msgstr ""
+
+#: src/view/canvas_view.cpp:384
+msgid "click for details"
+msgstr ""
+
+#: src/app/tab_lifecycle.cpp:345
+msgid "Release to move to a new window."
+msgstr ""
+
+#: src/app/tab_lifecycle.cpp:857 src/app/deliver_result.cpp:117
+#, c-format
+msgid "Opening PDF %d of %d - Loading 0%%"
+msgstr ""
+
+#: src/app/tab_lifecycle.cpp:860
+msgid "Loading 0%"
+msgstr ""
+
+#: src/app/tab_lifecycle.cpp:1122
+msgid ""
+"Undercover: press Space to switch between circle and band, Ctrl+Shift+N to "
+"turn it off"
+msgstr ""
+
+#: src/app/tab_lifecycle.cpp:1148
+msgid ""
+"This PDF was opened in Protected Mode: links and external components (e.g. "
+"3D models) are disabled."
+msgstr ""
+
+#: src/app/tab_lifecycle.cpp:1152
+msgid "Disable for this PDF"
+msgstr ""
+
+#: src/app/tab_lifecycle.cpp:1169
+msgid ""
+"This 3D PDF uses JavaScript, which Montecristo does not run: buttons, "
+"configurators and animations written in the file may not work, and some "
+"parts of the model may not be shown as the file intends."
+msgstr ""
+
+#: src/app/tab_lifecycle.cpp:1389 src/ui/window_actions.cpp:1281
+#, c-format
+msgid "Save changes to \"%s\"?"
+msgstr ""
+
+#: src/app/tab_lifecycle.cpp:1396 src/app/tab_lifecycle.cpp:1514
+#: src/ui/window_actions.cpp:1288 src/tools/source_window.cpp:251
+msgid "Don't save"
+msgstr ""
+
+#: src/app/tab_lifecycle.cpp:1494
+#, c-format
+msgid "Save changes to \"%s\" before closing?"
+msgstr ""
+
+#: src/app/tab_lifecycle.cpp:1499
+#, c-format
+msgid "%u documents have unsaved changes"
+msgstr ""
+
+#: src/app/tab_lifecycle.cpp:1514
+msgid "Save all"
+msgstr ""
+
+#: src/app/tab_lifecycle.cpp:1616
+msgid "document"
+msgstr ""
+
+#: src/app/tab_lifecycle.cpp:1631
+msgid "Password required"
+msgstr ""
+
+#: src/app/tab_lifecycle.cpp:1641
+msgid "This PDF is password protected."
+msgstr ""
+
+#: src/app/tab_lifecycle.cpp:1646
+msgid "Incorrect password, try again."
+msgstr ""
+
+#: src/app/tab_lifecycle.cpp:1660 src/model/tab_hover.cpp:586
+#: src/model/link_actions.cpp:274
+msgid "Open"
+msgstr ""
+
+#: src/model/tab_selection.cpp:241
+#, c-format
+msgid "Copying text %d%% (%d/%d)"
+msgstr ""
+
+#: src/model/tab_selection.cpp:241
+#, c-format
+msgid "Applying to text %d%% (%d/%d)"
+msgstr ""
+
+#: src/model/tab_hover.cpp:610
+#, c-format
+msgid ""
+"This link points to an address this viewer doesn't open (only http, https "
+"and mailto): %s"
+msgstr ""
+
+#: src/model/tab_hover.cpp:618
+msgid "Open this link in the browser?"
+msgstr ""
+
+#: src/model/tab_hover.cpp:628
+msgid "File path can't be represented as a URI"
+msgstr ""
+
+#: src/model/tab_hover.cpp:632
+msgid "Open this file with the system's program?"
+msgstr ""
+
+#: src/model/tab_hover.cpp:679
+#, c-format
+msgid "Couldn't export the 3D model: %s"
+msgstr ""
+
+#: src/model/tab_hover.cpp:691
+msgid "Export failed: the destination must be a local file."
+msgstr ""
+
+#: src/model/tab_hover.cpp:726
+#, c-format
+msgid "model.%s"
+msgstr ""
+
+#: src/model/tab_hover.cpp:728
+#, c-format
+msgid "%s files"
+msgstr ""
+
+#: src/model/tab_hover.cpp:731
+msgid "Export 3D model"
+msgstr ""
+
+#: src/model/tab_hover.cpp:777
+#, c-format
+msgid "Couldn't save the image: %s"
+msgstr ""
+
+#: src/model/tab_hover.cpp:787
+msgid "Saving the image failed: the destination must be a local file."
+msgstr ""
+
+#: src/model/link_actions.cpp:20
+msgid "a jump within this document"
+msgstr ""
+
+#: src/model/link_actions.cpp:21
+msgid "a page move"
+msgstr ""
+
+#: src/model/link_actions.cpp:22
+msgid "opening another document"
+msgstr ""
+
+#: src/model/link_actions.cpp:23
+msgid "opening a file"
+msgstr ""
+
+#: src/model/link_actions.cpp:24
+msgid "opening an address"
+msgstr ""
+
+#: src/model/link_actions.cpp:25
+msgid "opening a file embedded in the document"
+msgstr ""
+
+#: src/model/link_actions.cpp:26
+msgid "clearing the form"
+msgstr ""
+
+#: src/model/link_actions.cpp:27
+msgid "sending the form's data over the network"
+msgstr ""
+
+#: src/model/link_actions.cpp:28
+msgid "an action this viewer doesn't perform"
+msgstr ""
+
+#: src/model/link_actions.cpp:31
+msgid "an unknown action"
+msgstr ""
+
+#: src/model/link_actions.cpp:328
+msgid "The file the link points to doesn't exist at the given location"
+msgstr ""
+
+#: src/model/link_actions.cpp:330 src/model/link_actions.cpp:404
+msgid "The file the link points to doesn't exist next to this document"
+msgstr ""
+
+#: src/model/link_actions.cpp:338
+msgid ""
+"The link points to a file this app doesn't open (to allow opening it with "
+"the system's program: Settings > Security)"
+msgstr ""
+
+#: src/model/link_actions.cpp:357
+msgid "Open the file this document points to?"
+msgstr ""
+
+#: src/model/link_actions.cpp:358
+msgid "Open the linked document?"
+msgstr ""
+
+#: src/model/link_actions.cpp:402
+msgid "The link doesn't indicate which file to open"
+msgstr ""
+
+#: src/model/link_actions.cpp:424
+msgid ""
+"Open a document from a network location? Your system may send your "
+"credentials to that computer."
+msgstr ""
+
+#: src/model/link_actions.cpp:461
+#, c-format
+msgid "This link requests %s (%s): not supported"
+msgstr ""
+
+#: src/model/link_actions.cpp:464 src/model/link_actions.cpp:490
+#, c-format
+msgid "This link requests %s: not allowed (Settings > Security)"
+msgstr ""
+
+#: src/model/link_actions.cpp:513
+msgid "This link's destination doesn't exist in this document"
+msgstr ""
+
+#: src/model/tab_annotations.cpp:80
+msgid "Unsupported image format"
+msgstr ""
+
+#: src/model/tab_annotations.cpp:90 src/model/tab_annotations.cpp:130
+msgid "Image too large"
+msgstr ""
+
+#: src/model/tab_annotations.cpp:3580
+#, c-format
+msgid ""
+"%s\n"
+"\n"
+"Format declared in the PDF: %s\n"
+"Size of the /3DD stream: %s bytes"
+msgstr ""
+
+#: src/model/tab_annotations.cpp:3588
+#, c-format
+msgid "File: %s, page %d"
+msgstr ""
+
+#: src/model/tab_annotations.cpp:3596
+msgid "Unable to display the 3D model"
+msgstr ""
+
+#: src/model/tab_annotations.cpp:4048
+msgid "Note color"
+msgstr ""
+
+#: src/model/tab_annotations.cpp:4309
+msgid "Change note color..."
+msgstr ""
+
+#: src/model/tab_annotations.cpp:4332
+msgid "Delete note"
+msgstr ""
+
+#: src/model/tab_annotations.cpp:4630
+msgid "Edit link"
+msgstr ""
+
+#: src/model/tab_annotations.cpp:4755 src/model/tab_annotations.cpp:4811
+#: src/ui/rich_text_view.cpp:608 src/model/organize_ops.cpp:1586
+msgid "Copy"
+msgstr ""
+
+#: src/model/tab_annotations.cpp:4760 src/ui/rich_text_view.cpp:612
+msgid "Select all"
+msgstr ""
+
+#: src/model/tab_annotations.cpp:4773 src/model/tab_annotations.cpp:4885
+msgid "Highlight text"
+msgstr ""
+
+#: src/model/tab_annotations.cpp:4774 src/model/tab_annotations.cpp:4886
+msgid "Underline"
+msgstr ""
+
+#: src/model/tab_annotations.cpp:4775 src/model/tab_annotations.cpp:4887
+msgid "Strikethrough"
+msgstr ""
+
+#: src/model/tab_annotations.cpp:4776 src/model/tab_annotations.cpp:4888
+msgid "Squiggly underline"
+msgstr ""
+
+#: src/model/tab_annotations.cpp:4791
+msgid "Copy image"
+msgstr ""
+
+#: src/model/tab_annotations.cpp:4795
+msgid "Save image..."
+msgstr ""
+
+#: src/model/tab_annotations.cpp:4803
+msgid "Show image metadata"
+msgstr ""
+
+#: src/model/tab_annotations.cpp:4822 src/ui/rich_text_view.cpp:610
+#: src/model/organize_ops.cpp:1579
+msgid "Paste"
+msgstr ""
+
+#: src/model/tab_annotations.cpp:4827 src/model/organize_ops.cpp:1593
+msgid "Duplicate"
+msgstr ""
+
+#: src/model/tab_annotations.cpp:4834
+msgid "Rotate 90° clockwise"
+msgstr ""
+
+#: src/model/tab_annotations.cpp:4842
+msgid "Open link"
+msgstr ""
+
+#: src/model/tab_annotations.cpp:4845
+msgid "Edit link..."
+msgstr ""
+
+#: src/model/tab_annotations.cpp:4904
+msgid "Clear formatting"
+msgstr ""
+
+#: src/ui/window_actions.cpp:88
+msgid "Could not determine the executable path to open a new window"
+msgstr ""
+
+#: src/ui/window_actions.cpp:117
+#, c-format
+msgid "Could not open a new window: %s"
+msgstr ""
+
+#: src/ui/window_actions.cpp:347
+msgid "Close Other Tabs"
+msgstr ""
+
+#: src/ui/window_actions.cpp:394
+#, c-format
+msgid "%.0f MB memory · %d/%d pages rendered"
+msgstr ""
+
+#: src/ui/window_actions.cpp:486 src/ui/rich_text_view.cpp:449
+msgid "Back"
+msgstr ""
+
+#: src/ui/window_actions.cpp:496
+msgid "No Recent Files"
+msgstr ""
+
+#: src/ui/window_actions.cpp:617
+msgid "3D (PRC/U3D)"
+msgstr ""
+
+#: src/ui/window_actions.cpp:620
+msgid "AcroForm fields"
+msgstr ""
+
+#: src/ui/window_actions.cpp:623
+msgid "JavaScript"
+msgstr ""
+
+#: src/ui/window_actions.cpp:626
+msgid "External links"
+msgstr ""
+
+#: src/ui/window_actions.cpp:629
+msgid "Annotation tools"
+msgstr ""
+
+#: src/ui/window_actions.cpp:631
+msgid "none - reduced variant"
+msgstr ""
+
+#: src/ui/window_actions.cpp:650
+msgid "Latest version"
+msgstr ""
+
+#: src/ui/window_actions.cpp:652
+msgid "Could not check"
+msgstr ""
+
+#: src/ui/window_actions.cpp:669
+msgid "Checking..."
+msgstr ""
+
+#: src/ui/window_actions.cpp:745
+msgid "Native document viewer (PDF, EPUB, XPS, CBZ, FB2, 3D PRC/U3D)."
+msgstr ""
+
+#: src/ui/window_actions.cpp:750
+msgid "Native document viewer (PDF, EPUB, XPS, CBZ, FB2)."
+msgstr ""
+
+#: src/ui/window_actions.cpp:769
+msgid "Modules"
+msgstr ""
+
+#: src/ui/window_actions.cpp:770
+msgid "Toolkit"
+msgstr ""
+
+#: src/ui/window_actions.cpp:776
+msgid "Build fingerprint"
+msgstr ""
+
+#: src/ui/window_actions.cpp:780
+msgid "License"
+msgstr ""
+
+#: src/ui/window_actions.cpp:781
+msgid ""
+"GNU AGPL v3 or later. No warranty. Third-party components and their "
+"licenses: see THIRD_PARTY_NOTICES.md."
+msgstr ""
+
+#: src/ui/window_actions.cpp:784
+msgid "Copyright"
+msgstr ""
+
+#: src/ui/window_actions.cpp:786
+msgid "Contact"
+msgstr ""
+
+#: src/ui/window_actions.cpp:792 src/ui/window_actions.cpp:813
+msgid "Version"
+msgstr ""
+
+#: src/ui/window_actions.cpp:803
+msgid "Check for updates"
+msgstr ""
+
+#: src/ui/window_actions.cpp:842
+msgid "Undo the last action"
+msgstr ""
+
+#: src/ui/window_actions.cpp:843
+msgid "Redo the last undone action"
+msgstr ""
+
+#: src/ui/window_actions.cpp:844
+msgid "Open a document in a new tab"
+msgstr ""
+
+#: src/ui/window_actions.cpp:845
+msgid "Save changes"
+msgstr ""
+
+#: src/ui/window_actions.cpp:846 src/ui/window_actions.cpp:847
+msgid "Close the current tab"
+msgstr ""
+
+#: src/ui/window_actions.cpp:848
+msgid "Close other tabs"
+msgstr ""
+
+#: src/ui/window_actions.cpp:849
+msgid "Close all tabs"
+msgstr ""
+
+#: src/ui/window_actions.cpp:850
+msgid "Move the tab to a new window"
+msgstr ""
+
+#: src/ui/window_actions.cpp:851
+msgid "Next tab"
+msgstr ""
+
+#: src/ui/window_actions.cpp:852
+msgid "Previous tab"
+msgstr ""
+
+#: src/ui/window_actions.cpp:853
+msgid "Search the document"
+msgstr ""
+
+#: src/ui/window_actions.cpp:854
+msgid "Next search result"
+msgstr ""
+
+#: src/ui/window_actions.cpp:855
+msgid "Previous search result"
+msgstr ""
+
+#: src/ui/window_actions.cpp:856
+msgid "Copy the selected text"
+msgstr ""
+
+#: src/ui/window_actions.cpp:857
+msgid "Highlight the selected text"
+msgstr ""
+
+#: src/ui/window_actions.cpp:858
+msgid "Underline the selected text"
+msgstr ""
+
+#: src/ui/window_actions.cpp:859
+msgid "Strike through the selected text"
+msgstr ""
+
+#: src/ui/window_actions.cpp:860
+msgid "Squiggly underline the selected text"
+msgstr ""
+
+#: src/ui/window_actions.cpp:862
+msgid "Show/hide the annotation bar"
+msgstr ""
+
+#: src/ui/window_actions.cpp:863
+msgid "Copy the selected annotation"
+msgstr ""
+
+#: src/ui/window_actions.cpp:864
+msgid "Paste the copied annotation"
+msgstr ""
+
+#: src/ui/window_actions.cpp:865
+msgid "Duplicate the selected annotation"
+msgstr ""
+
+#: src/ui/window_actions.cpp:866
+msgid ""
+"Rotate the selected annotation 90° clockwise (lines, shapes, drawings, "
+"images, free text)"
+msgstr ""
+
+#: src/ui/window_actions.cpp:867
+msgid "Del"
+msgstr ""
+
+#: src/ui/window_actions.cpp:867
+msgid "Delete the selected annotation"
+msgstr ""
+
+#: src/ui/window_actions.cpp:868
+msgid ""
+"Select Tool: add an annotation to the selection, or remove it; copy, paste, "
+"duplicate, rotate, delete and colour then apply to all of them"
+msgstr ""
+
+#: src/ui/window_actions.cpp:869
+msgid ""
+"Select Tool: drag a rectangle on an empty spot to add every annotation it "
+"touches"
+msgstr ""
+
+#: src/ui/window_actions.cpp:870
+msgid "Select Tool: clear the annotation selection"
+msgstr ""
+
+#: src/ui/window_actions.cpp:872
+msgid "Turn Undercover on/off"
+msgstr ""
+
+#: src/ui/window_actions.cpp:873
+msgid "Space"
+msgstr ""
+
+#: src/ui/window_actions.cpp:873
+msgid "Undercover: switch between circle and band"
+msgstr ""
+
+#: src/ui/window_actions.cpp:874
+msgid "PgUp / PgDn"
+msgstr ""
+
+#: src/ui/window_actions.cpp:874
+msgid "Previous / next page"
+msgstr ""
+
+#: src/ui/window_actions.cpp:875
+msgid "Previous / next page; when zoomed in, scroll up / down within the page"
+msgstr ""
+
+#: src/ui/window_actions.cpp:876
+msgid ""
+"Previous / next page; when the page is wider than the window, scroll left / "
+"right"
+msgstr ""
+
+#: src/ui/window_actions.cpp:877 src/ui/window_actions.cpp:878
+msgid "Zoom in / out"
+msgstr ""
+
+#: src/ui/window_actions.cpp:878
+msgid "Ctrl+wheel"
+msgstr ""
+
+#: src/ui/window_actions.cpp:879
+msgid "Wheel pressed"
+msgstr ""
+
+#: src/ui/window_actions.cpp:879
+msgid "Drag to scroll (pan)"
+msgstr ""
+
+#: src/ui/window_actions.cpp:880
+msgid "Next / previous form field"
+msgstr ""
+
+#: src/ui/window_actions.cpp:881
+msgid "Enter / Space"
+msgstr ""
+
+#: src/ui/window_actions.cpp:881
+msgid "Activate the selected form field"
+msgstr ""
+
+#: src/ui/window_actions.cpp:882
+msgid "Exit fullscreen"
+msgstr ""
+
+#: src/ui/window_actions.cpp:1008
+#, c-format
+msgid "Could not print page %d: %s"
+msgstr ""
+
+#: src/ui/window_actions.cpp:1114
+#, c-format
+msgid "Could not print: %s"
+msgstr ""
+
+#: src/ui/window_actions.cpp:1114
+msgid "unknown error"
+msgstr ""
+
+#: src/ui/window_actions.cpp:1193
+#, c-format
+msgid "Print \"%s\" with unsaved changes?"
+msgstr ""
+
+#: src/ui/window_actions.cpp:1197
+msgid ""
+"Printing uses the saved file: changes that are not saved are not printed. "
+"Saving writes the watermark permanently into the page content. After that it "
+"can no longer be edited or removed."
+msgstr ""
+
+#: src/ui/window_actions.cpp:1199
+msgid ""
+"Printing uses the saved file: changes that are not saved are not printed."
+msgstr ""
+
+#: src/ui/window_actions.cpp:1200
+msgid "Print anyway"
+msgstr ""
+
+#: src/ui/window_actions.cpp:1200
+msgid "Save and print"
+msgstr ""
+
+#: src/ui/window_actions.cpp:1285
+msgid ""
+"The new window opens the saved file. Saving writes the watermark permanently "
+"into the page content. After that it can no longer be edited or removed."
+msgstr ""
+
+#: src/ui/window_actions.cpp:1287
+msgid ""
+"The new window opens the saved file: changes that are not saved stay in this "
+"window and are lost."
+msgstr ""
+
+#: src/ui/window_actions.cpp:1494
+#, c-format
+msgid "Could not save as: %s"
+msgstr ""
+
+#: src/ui/window_actions.cpp:1726
+msgid "Save As"
+msgstr ""
+
+#: src/tools/protect_bar.cpp:56
+msgid "Signed, trusted"
+msgstr ""
+
+#: src/tools/protect_bar.cpp:57
+msgid "Signed, not trusted"
+msgstr ""
+
+#: src/tools/protect_bar.cpp:58
+msgid "Signature not verifiable"
+msgstr ""
+
+#: src/tools/protect_bar.cpp:59
+msgid "Signed, changed afterwards"
+msgstr ""
+
+#: src/tools/protect_bar.cpp:60
+msgid "Signature altered"
+msgstr ""
+
+#: src/tools/protect_bar.cpp:68
+msgid "Intact, signed by a trusted signer"
+msgstr ""
+
+#: src/tools/protect_bar.cpp:69
+msgid "Intact, but the signer is not trusted"
+msgstr ""
+
+#: src/tools/protect_bar.cpp:70
+msgid "Could not be verified"
+msgstr ""
+
+#: src/tools/protect_bar.cpp:71
+msgid "Intact, but the document was changed after signing"
+msgstr ""
+
+#: src/tools/protect_bar.cpp:72
+msgid "The signed content was altered"
+msgstr ""
+
+#: src/tools/protect_bar.cpp:82
+msgid ""
+"The certificate was revoked before the date the signature is proven to exist."
+msgstr ""
+
+#: src/tools/protect_bar.cpp:85
+msgid "Self-signed certificate."
+msgstr ""
+
+#: src/tools/protect_bar.cpp:86
+msgid "The certificate's issuer is not among the trusted certificates."
+msgstr ""
+
+#: src/tools/protect_bar.cpp:87
+msgid ""
+"The certificate has expired, and no valid timestamp proves the signature was "
+"made before."
+msgstr ""
+
+#: src/tools/protect_bar.cpp:88
+msgid "The signature contains no certificate."
+msgstr ""
+
+#: src/tools/protect_bar.cpp:89
+msgid "The certificate could not be checked."
+msgstr ""
+
+#: src/tools/protect_bar.cpp:90
+msgid ""
+"The certificate was revoked, and no timestamp proves the signature was made "
+"before."
+msgstr ""
+
+#: src/tools/protect_bar.cpp:91
+msgid "The certificate is not meant for signing."
+msgstr ""
+
+#: src/tools/protect_bar.cpp:175
+msgid "Document protected by password"
+msgstr ""
+
+#: src/tools/protect_bar.cpp:220
+#, c-format
+msgid "%d signatures - %s"
+msgstr ""
+
+#: src/tools/protect_bar.cpp:253
+msgid "Checking online..."
+msgstr ""
+
+#: src/tools/protect_bar.cpp:253 src/tools/protect_bar.cpp:1087
+msgid "Check online"
+msgstr ""
+
+#: src/tools/protect_bar.cpp:296
+msgid ""
+"Revocation is checked with the evidence the document carries and, where it "
+"is missing, online with the certificate authority. Without a timestamp, "
+"signing dates are declared by the signer."
+msgstr ""
+
+#: src/tools/protect_bar.cpp:298
+msgid ""
+"Online checking is off in Settings: revocation is checked only with the "
+"evidence the document carries. Without a timestamp, signing dates are "
+"declared by the signer."
+msgstr ""
+
+#: src/tools/protect_bar.cpp:301
+msgid ""
+"The app never goes online: revocation is checked only with the evidence the "
+"document carries. Without a timestamp, signing dates are declared by the "
+"signer."
+msgstr ""
+
+#: src/tools/protect_bar.cpp:320
+#, c-format
+msgid "EU trusted list built into this version: %s."
+msgstr ""
+
+#: src/tools/protect_bar.cpp:326
+msgid ""
+"It is more than six months old, so recent changes to the national lists are "
+"not reflected. Install a newer version of the app."
+msgstr ""
+
+#: src/tools/protect_bar.cpp:337
+msgid "Open the trusted certificates folder"
+msgstr ""
+
+#: src/tools/protect_bar.cpp:340
+msgid ""
+"Certificates in this folder (.pem, .crt, .cer) are trusted in addition to "
+"the built-in EU list"
+msgstr ""
+
+#: src/tools/protect_bar.cpp:360
+msgid "Unknown signer"
+msgstr ""
+
+#: src/tools/protect_bar.cpp:384
+msgid ""
+"The certificate authority is on the EU trusted list built into this app."
+msgstr ""
+
+#: src/tools/protect_bar.cpp:394
+#, c-format
+msgid "Signed no later than %s (proven by a timestamp from %s)"
+msgstr ""
+
+#: src/tools/protect_bar.cpp:396
+#, c-format
+msgid "Signed no later than %s (proven by a document timestamp)"
+msgstr ""
+
+#: src/tools/protect_bar.cpp:400
+msgid "The certificate has expired since, but was valid at that date."
+msgstr ""
+
+#: src/tools/protect_bar.cpp:404
+#, c-format
+msgid "Signed on %s (date declared by the signer, not proven)"
+msgstr ""
+
+#: src/tools/protect_bar.cpp:412
+#, c-format
+msgid ""
+"Not revoked, according to the certificate authority (%s), checked online."
+msgstr ""
+
+#: src/tools/protect_bar.cpp:416
+msgid "Not revoked, according to the evidence included in the document."
+msgstr ""
+
+#: src/tools/protect_bar.cpp:420
+#, c-format
+msgid "The certificate was revoked on %s, after the proven signing date."
+msgstr ""
+
+#: src/tools/protect_bar.cpp:426
+#, c-format
+msgid "The certificate was revoked on %s."
+msgstr ""
+
+#: src/tools/protect_bar.cpp:430
+msgid ""
+"Revocation not checked: the document carries no revocation evidence, and the "
+"certificate authority gave no usable answer online."
+msgstr ""
+
+#: src/tools/protect_bar.cpp:433
+msgid "Revocation not checked: the document carries no revocation evidence."
+msgstr ""
+
+#: src/tools/protect_bar.cpp:438
+#, c-format
+msgid "Revocation checked online with the certificate authority (%s)."
+msgstr ""
+
+#: src/tools/protect_bar.cpp:447
+msgid "Show on page"
+msgstr ""
+
+#: src/tools/protect_bar.cpp:456
+msgid "Invisible signature"
+msgstr ""
+
+#: src/tools/protect_bar.cpp:479
+#, c-format
+msgid "Changed after signing in a way the signature does not allow: %s."
+msgstr ""
+
+#: src/tools/protect_bar.cpp:485
+msgid ""
+"Content was added after this signature, and the app could not tell what it "
+"is."
+msgstr ""
+
+#: src/tools/protect_bar.cpp:489
+msgid ""
+"Annotations were added or changed after signing. They are allowed, but they "
+"can cover the signed text: check them."
+msgstr ""
+
+#: src/tools/protect_bar.cpp:492
+msgid ""
+"Other allowed additions after signing (another signature, a filled-in form, "
+"revocation evidence)."
+msgstr ""
+
+#: src/tools/protect_bar.cpp:495
+msgid ""
+"Data was appended to the file after signing, with no effect on the content."
+msgstr ""
+
+#: src/tools/protect_bar.cpp:573
+msgid "There are unsaved annotations or form fields."
+msgstr ""
+
+#: src/tools/protect_bar.cpp:575
+msgid ""
+"Save your changes (the \"Save\" button or Ctrl+S) before changing the "
+"document's protection - otherwise the protected file won't contain them."
+msgstr ""
+
+#: src/tools/protect_bar.cpp:592 src/tools/protect_bar.cpp:864
+#: src/tools/protect_bar.cpp:1029
+msgid "Change password"
+msgstr ""
+
+#: src/tools/protect_bar.cpp:592
+msgid "Set password"
+msgstr ""
+
+#: src/tools/protect_bar.cpp:615
+msgid "New password:"
+msgstr ""
+
+#: src/tools/protect_bar.cpp:616
+msgid "Document password:"
+msgstr ""
+
+#: src/tools/protect_bar.cpp:658
+msgid "Confirm password:"
+msgstr ""
+
+#: src/tools/protect_bar.cpp:745
+msgid "very weak"
+msgstr ""
+
+#: src/tools/protect_bar.cpp:746
+msgid "weak"
+msgstr ""
+
+#: src/tools/protect_bar.cpp:747
+msgid "fair"
+msgstr ""
+
+#: src/tools/protect_bar.cpp:748
+msgid "strong"
+msgstr ""
+
+#: src/tools/protect_bar.cpp:749
+msgid "very strong"
+msgstr ""
+
+#: src/tools/protect_bar.cpp:767
+msgid "Strength: 0 bits"
+msgstr ""
+
+#: src/tools/protect_bar.cpp:769
+#, c-format
+msgid "Strength: %.0f bits (%s)"
+msgstr ""
+
+#: src/tools/protect_bar.cpp:790
+msgid "The password can't be empty."
+msgstr ""
+
+#: src/tools/protect_bar.cpp:794
+msgid "The two passwords don't match."
+msgstr ""
+
+#: src/tools/protect_bar.cpp:861
+msgid "Change the password of a signed document?"
+msgstr ""
+
+#: src/tools/protect_bar.cpp:879
+msgid "Remove the password from the document?"
+msgstr ""
+
+#: src/tools/protect_bar.cpp:881
+msgid ""
+"The file will be saved without a password: anyone who has it will be able to "
+"open it. This cannot be undone."
+msgstr ""
+
+#: src/tools/protect_bar.cpp:887 src/tools/protect_bar.cpp:1033
+msgid "Remove password"
+msgstr ""
+
+#: src/tools/protect_bar.cpp:900
+msgid "-unprotected"
+msgstr ""
+
+#: src/tools/protect_bar.cpp:900
+msgid "-protected"
+msgstr ""
+
+#: src/tools/protect_bar.cpp:901
+msgid "Save unprotected copy as"
+msgstr ""
+
+#: src/tools/protect_bar.cpp:901
+msgid "Save protected copy as"
+msgstr ""
+
+#: src/tools/protect_bar.cpp:965
+msgid "Protection failed: the destination must be a local file."
+msgstr ""
+
+#: src/tools/protect_bar.cpp:966
+msgid ""
+"Protection failed: the file is open in Montecristo. Choose another name."
+msgstr ""
+
+#: src/tools/protect_bar.cpp:1025
+msgid "Set password (saves an encrypted copy)"
+msgstr ""
+
+#: src/tools/protect_bar.cpp:1037
+msgid "Undercover: hides the document except around the pointer (Ctrl+Shift+N)"
+msgstr ""
+
+#: src/tools/protect_bar.cpp:1073
+msgid "Digital signatures of this document"
+msgstr ""
+
+#: src/tools/protect_bar.cpp:1090
+msgid ""
+"Asks the certificate authorities whether the signers' certificates have been "
+"revoked. They receive your IP address and which certificate is being checked."
+msgstr ""
+
+#: src/tools/protect_bar.cpp:1097
+msgid "Close the Protect bar"
+msgstr ""
+
+#: src/tools/protect_bar.cpp:1204
+#, c-format
+msgid "Unable to protect the document: %s"
+msgstr ""
+
+#: src/tools/protect_bar.cpp:1210
+msgid "Password removed"
+msgstr ""
+
+#: src/tools/protect_bar.cpp:1210
+msgid "Password changed"
+msgstr ""
+
+#: src/tools/protect_bar.cpp:1212
+msgid "The document no longer has a password."
+msgstr ""
+
+#: src/tools/protect_bar.cpp:1213
+msgid "The document is now protected by the new password."
+msgstr ""
+
+#: src/tools/protect_bar.cpp:1218
+msgid "Protection removed"
+msgstr ""
+
+#: src/tools/protect_bar.cpp:1218
+msgid "Password set"
+msgstr ""
+
+#: src/tools/protect_bar.cpp:1220
+#, c-format
+msgid ""
+"Copy written to:\n"
+"%s"
+msgstr ""
+
+#: src/tools/source_window.cpp:140
+msgid "Editing the source can irreversibly corrupt the PDF."
+msgstr ""
+
+#: src/tools/source_window.cpp:142
+msgid ""
+"A syntax error in an object, or an edit to a reference inconsistent with the "
+"rest of the document, can make the file unreadable by other PDF readers (or "
+"by this viewer itself). Are you sure you want to continue?"
+msgstr ""
+
+#: src/tools/source_window.cpp:247
+#, c-format
+msgid "Save changes to the source of \"%s\"?"
+msgstr ""
+
+#: src/tools/source_window.cpp:297
+#, c-format
+msgid "Source of %s"
+msgstr ""
+
+#: src/tools/source_window.cpp:309
+msgid "Edit"
+msgstr ""
+
+#: src/tools/source_window.cpp:331
+msgid "Loading source..."
+msgstr ""
+
+#: src/tools/source_window.cpp:427
+#, c-format
+msgid ""
+"You need to save the changes to \"%s\" before opening the source, otherwise "
+"they will be lost."
+msgstr ""
+
+#: src/tools/source_window.cpp:432
+msgid "Discard changes"
+msgstr ""
+
+#: src/tools/source_window.cpp:446
+#, c-format
+msgid "Loading: %d%%"
+msgstr ""
+
+#: src/tools/source_window.cpp:456
+#, c-format
+msgid "Unable to extract the PDF source: %s"
+msgstr ""
+
+#: src/tools/source_window.cpp:525
+#, c-format
+msgid "Unable to save the PDF source (object %d): %s"
+msgstr ""
+
+#: src/tools/source_window.cpp:527
+#, c-format
+msgid "Unable to save the PDF source: %s"
+msgstr ""
+
+#: src/core/exif_reader.cpp:182 src/core/exif_reader.cpp:217
+msgid "(empty)"
+msgstr ""
+
+#: src/core/exif_reader.cpp:193 src/core/exif_reader.cpp:211
+#, c-format
+msgid ", … (%u values total)"
+msgstr ""
+
+#: src/core/exif_reader.cpp:221
+#, c-format
+msgid "… (%u bytes total)"
+msgstr ""
+
+#: src/core/exif_reader.cpp:227
+msgid "Normal"
+msgstr ""
+
+#: src/core/exif_reader.cpp:228
+msgid "Flipped horizontally"
+msgstr ""
+
+#: src/core/exif_reader.cpp:229
+msgid "Rotated 180°"
+msgstr ""
+
+#: src/core/exif_reader.cpp:230
+msgid "Flipped vertically"
+msgstr ""
+
+#: src/core/exif_reader.cpp:231
+msgid "Flipped and rotated 90° (counter-clockwise)"
+msgstr ""
+
+#: src/core/exif_reader.cpp:232
+msgid "Rotated 90° (clockwise)"
+msgstr ""
+
+#: src/core/exif_reader.cpp:233
+msgid "Flipped and rotated 90° (clockwise)"
+msgstr ""
+
+#: src/core/exif_reader.cpp:234
+msgid "Rotated 90° (counter-clockwise)"
+msgstr ""
+
+#: src/core/exif_reader.cpp:256
+msgid "Original capture date"
+msgstr ""
+
+#: src/core/exif_reader.cpp:257
+msgid "Digitization date"
+msgstr ""
+
+#: src/core/exif_reader.cpp:258
+msgid "Exposure time"
+msgstr ""
+
+#: src/core/exif_reader.cpp:259
+msgid "Aperture (f-number)"
+msgstr ""
+
+#: src/core/exif_reader.cpp:260
+msgid "ISO sensitivity"
+msgstr ""
+
+#: src/core/exif_reader.cpp:261
+msgid "Focal length"
+msgstr ""
+
+#: src/core/exif_reader.cpp:262
+msgid "35mm equivalent focal length"
+msgstr ""
+
+#: src/core/exif_reader.cpp:263
+msgid "Flash"
+msgstr ""
+
+#: src/core/exif_reader.cpp:263
+msgid "Fired"
+msgstr ""
+
+#: src/core/exif_reader.cpp:263
+msgid "Not fired"
+msgstr ""
+
+#: src/core/exif_reader.cpp:265
+msgid "Unknown"
+msgstr ""
+
+#: src/core/exif_reader.cpp:265
+msgid "Average"
+msgstr ""
+
+#: src/core/exif_reader.cpp:265
+msgid "Center-weighted average"
+msgstr ""
+
+#: src/core/exif_reader.cpp:265
+msgid "Spot"
+msgstr ""
+
+#: src/core/exif_reader.cpp:266
+msgid "Multi-spot"
+msgstr ""
+
+#: src/core/exif_reader.cpp:266
+msgid "Multi-zone"
+msgstr ""
+
+#: src/core/exif_reader.cpp:266
+msgid "Partial"
+msgstr ""
+
+#: src/core/exif_reader.cpp:267
+msgid "Metering mode"
+msgstr ""
+
+#: src/core/exif_reader.cpp:267
+msgid "Other"
+msgstr ""
+
+#: src/core/exif_reader.cpp:269
+msgid "Width (EXIF)"
+msgstr ""
+
+#: src/core/exif_reader.cpp:270
+msgid "Height (EXIF)"
+msgstr ""
+
+#: src/core/exif_reader.cpp:271
+msgid "Lens"
+msgstr ""
+
+#: src/core/exif_reader.cpp:276
+#, c-format
+msgid "EXIF tag 0x%04X"
+msgstr ""
+
+#: src/core/exif_reader.cpp:309
+msgid "GPS altitude"
+msgstr ""
+
+#: src/core/exif_reader.cpp:316
+#, c-format
+msgid "GPS tag 0x%04X"
+msgstr ""
+
+#: src/core/exif_reader.cpp:324
+msgid "GPS position"
+msgstr ""
+
+#: src/core/exif_reader.cpp:376
+msgid "Camera manufacturer"
+msgstr ""
+
+#: src/core/exif_reader.cpp:377
+msgid "Camera model"
+msgstr ""
+
+#: src/core/exif_reader.cpp:378
+msgid "Software"
+msgstr ""
+
+#: src/core/exif_reader.cpp:379
+msgid "Date and time"
+msgstr ""
+
+#: src/core/exif_reader.cpp:382
+msgid "Orientation"
+msgstr ""
+
+#: src/core/exif_reader.cpp:382
+#, c-format
+msgid "Unknown (%u)"
+msgstr ""
+
+#: src/core/exif_reader.cpp:393
+#, c-format
+msgid "IFD0 tag 0x%04X"
+msgstr ""
+
+#: src/core/exif_reader.cpp:420
+#, c-format
+msgid "Thumbnail tag 0x%04X"
+msgstr ""
+
+#: src/app/deliver_result.cpp:80 src/app/deliver_result.cpp:87
+#, c-format
+msgid "Opening PDF %d of %d - Loading %d%%"
+msgstr ""
+
+#: src/app/deliver_result.cpp:93
+#, c-format
+msgid "Loading %d%%"
+msgstr ""
+
+#: src/app/deliver_result.cpp:219
+#, c-format
+msgid "Searching %d%% (%d/%d)"
+msgstr ""
+
+#: src/app/deliver_result.cpp:462 src/app/deliver_result.cpp:613
+msgid ""
+"The linked document does not contain the destination specified by the link"
+msgstr ""
+
+#: src/app/deliver_result.cpp:754
+msgid "Save image"
+msgstr ""
+
+#: src/app/deliver_result.cpp:759
+msgid "PNG files"
+msgstr ""
+
+#: src/app/deliver_result.cpp:779
+msgid "Embed annotations failed"
+msgstr ""
+
+#: src/app/deliver_result.cpp:779
+msgid "Save failed"
+msgstr ""
+
+#: src/app/deliver_result.cpp:919
+msgid "Optimization failed"
+msgstr ""
+
+#: src/app/deliver_result.cpp:922
+msgid "The file is already optimized"
+msgstr ""
+
+#: src/app/deliver_result.cpp:923 src/cli/optimize_cli.cpp:340
+msgid ""
+"The optimized copy was not smaller, so the original file was kept unchanged."
+msgstr ""
+
+#: src/app/deliver_result.cpp:931 src/cli/optimize_cli.cpp:106
+#, c-format
+msgid "From %s to %s (%d%% smaller)."
+msgstr ""
+
+#: src/app/deliver_result.cpp:932 src/cli/optimize_cli.cpp:107
+#, c-format
+msgid "From %s to %s (%d%% larger)."
+msgstr ""
+
+#: src/app/deliver_result.cpp:934
+#, c-format
+msgid "%s Saved as %s."
+msgstr ""
+
+#: src/app/deliver_result.cpp:940 src/cli/optimize_cli.cpp:91
+msgid ""
+"This is a dynamic XFA form: its XFA data, scripts included, was kept, "
+"because removing it would empty the form."
+msgstr ""
+
+#: src/app/deliver_result.cpp:947 src/cli/optimize_cli.cpp:93
+#, c-format
+msgid ""
+"JBIG2 or JPEG 2000 images that could not be converted and were left "
+"unchanged: %d."
+msgstr ""
+
+#: src/app/deliver_result.cpp:950 src/cli/optimize_cli.cpp:96
+msgid "The file structure was damaged and has been rebuilt."
+msgstr ""
+
+#: src/app/deliver_result.cpp:952 src/cli/optimize_cli.cpp:98
+#, c-format
+msgid "Earlier saved versions inside the file, not kept: %d."
+msgstr ""
+
+#: src/app/deliver_result.cpp:960
+msgid "Document optimized"
+msgstr ""
+
+#: src/app/deliver_result.cpp:1137 src/worker/worker_3d.cpp:1726
+msgid "mesh extraction failed"
+msgstr ""
+
+#: src/app/deliver_result.cpp:1222
+#, c-format
+msgid ""
+"Page %d is too complex to render at this zoom (stopped after %d s): zoom out "
+"to see it."
+msgstr ""
+
+#: src/app/deliver_result.cpp:1225
+#, c-format
+msgid "Unable to render page %d: %s"
+msgstr ""
+
+#: src/app/file_watch.cpp:133
+#, c-format
+msgid ""
+"\"%s\" changed on disk, but this tab has unsaved changes: close it without "
+"saving and reopen it to see the new version."
+msgstr ""
+
+#: src/core/document_format.cpp:26
+msgid "other"
+msgstr ""
+
+#: src/core/cli_optimize_args.cpp:130
+#, c-format
+msgid "option %s needs a value"
+msgstr ""
+
+#: src/core/cli_optimize_args.cpp:137
+#, c-format
+msgid "invalid value \"%s\" for %s: use high, medium or low"
+msgstr ""
+
+#: src/core/cli_optimize_args.cpp:180
+#, c-format
+msgid "only one file can be optimized at a time (\"%s\", \"%s\")"
+msgstr ""
+
+#: src/core/cli_optimize_args.cpp:198 src/core/cli_optimize_args.cpp:272
+#, c-format
+msgid "unknown option %s"
+msgstr ""
+
+#: src/core/cli_optimize_args.cpp:234
+#, c-format
+msgid ""
+"invalid value \"%s\" for --preset: use secure, anonymize, reduce or lock"
+msgstr ""
+
+#: src/core/cli_optimize_args.cpp:270
+#, c-format
+msgid "option --%s takes no value"
+msgstr ""
+
+#: src/core/cli_optimize_args.cpp:280
+msgid "missing --optimize"
+msgstr ""
+
+#: src/core/cli_optimize_args.cpp:284
+msgid "no PDF file given"
+msgstr ""
+
+#: src/core/cli_optimize_args.cpp:289 src/core/cli_optimize_args.cpp:294
+msgid "use either --output or --replace, not both"
+msgstr ""
+
+#: src/core/cli_optimize_args.cpp:290
+msgid ""
+"say where to write: --output=FILE for a copy, or --replace for the original"
+msgstr ""
+
+#: src/cli/optimize_cli.cpp:135
+msgid "Password: "
+msgstr ""
+
+#: src/cli/optimize_cli.cpp:186
+#, c-format
+msgid "montecristo: cannot open \"%s\": no such file"
+msgstr ""
+
+#: src/cli/optimize_cli.cpp:192
+msgid ""
+"montecristo: --output is the file being optimized: use --replace to replace "
+"it"
+msgstr ""
+
+#: src/cli/optimize_cli.cpp:196
+#, c-format
+msgid "montecristo: \"%s\" already exists: add --force to overwrite it"
+msgstr ""
+
+#: src/cli/optimize_cli.cpp:204
+msgid "montecristo: out of memory"
+msgstr ""
+
+#: src/cli/optimize_cli.cpp:225
+#, c-format
+msgid "montecristo: cannot open \"%s\": %s"
+msgstr ""
+
+#: src/cli/optimize_cli.cpp:233
+#, c-format
+msgid "montecristo: \"%s\" is not a PDF: only PDF files can be optimized"
+msgstr ""
+
+#: src/cli/optimize_cli.cpp:242
+#, c-format
+msgid ""
+"montecristo: \"%s\" is protected by a password: give it with --password-stdin"
+msgstr ""
+
+#: src/cli/optimize_cli.cpp:243
+#, c-format
+msgid "montecristo: wrong password for \"%s\""
+msgstr ""
+
+#: src/cli/optimize_cli.cpp:256
+msgid "Add --allow-break-signatures to optimize it anyway."
+msgstr ""
+
+#: src/cli/optimize_cli.cpp:266
+msgid "Settings:"
+msgstr ""
+
+#: src/cli/optimize_cli.cpp:281
+msgid "Nothing was written (--dry-run)."
+msgstr ""
+
+#: src/cli/optimize_cli.cpp:329
+#, c-format
+msgid "montecristo: unable to optimize the document: %s"
+msgstr ""
+
+#: src/cli/optimize_cli.cpp:345
+#, c-format
+msgid "Saved as %s."
+msgstr ""
+
+#: src/cli/optimize_cli.cpp:359
+msgid "Try \"montecristo --optimize --help\"."
+msgstr ""
+
+#: src/cli/optimize_cli.cpp:375
+msgid "montecristo: --password-stdin: no password on standard input"
+msgstr ""
+
+#: src/ui/rich_text_view.cpp:27
+msgid "Bold"
+msgstr ""
+
+#: src/ui/rich_text_view.cpp:28
+msgid "Italic"
+msgstr ""
+
+#: src/ui/rich_text_view.cpp:29
+msgid "Underlined"
+msgstr ""
+
+#: src/ui/rich_text_view.cpp:31
+msgid "Struck through"
+msgstr ""
+
+#: src/ui/rich_text_view.cpp:469 src/ui/rich_text_view.cpp:621
+msgid "Font size"
+msgstr ""
+
+#: src/ui/rich_text_view.cpp:472
+#, c-format
+msgid "%d pt (box default)"
+msgstr ""
+
+#: src/ui/rich_text_view.cpp:473
+#, c-format
+msgid "%d pt"
+msgstr ""
+
+#: src/ui/rich_text_view.cpp:503 src/ui/rich_text_view.cpp:557
+#: src/ui/markup_style_bar.cpp:286
+msgid "More Colors..."
+msgstr ""
+
+#: src/ui/rich_text_view.cpp:520 src/model/tab_forms.cpp:677
+#: src/ui/markup_style_bar.cpp:193 src/dialogs/watermark_dialog.cpp:303
+#: src/model/organize_ops.cpp:1455
+msgid "Apply"
+msgstr ""
+
+#: src/ui/rich_text_view.cpp:536 src/ui/rich_text_view.cpp:625
+msgid "Text color"
+msgstr ""
+
+#: src/ui/rich_text_view.cpp:540
+msgid "Box color"
+msgstr ""
+
+#: src/ui/rich_text_view.cpp:606
+msgid "Cut"
+msgstr ""
+
+#: src/app/license_3d.cpp:33
+msgid "The licence text is missing from this build."
+msgstr ""
+
+#: src/app/license_3d.cpp:137
+msgid "3D in Montecristo"
+msgstr ""
+
+#: src/app/license_3d.cpp:156
+msgid "This PDF goes beyond the page"
+msgstr ""
+
+#: src/app/license_3d.cpp:158
+msgid ""
+"There is a 3D model inside. Turn it around, take it apart piece by piece, "
+"look through it: all here, in the page you are reading."
+msgstr ""
+
+#: src/app/license_3d.cpp:162
+msgid ""
+"The 3D Modules are proprietary and have their own licence. If you do not "
+"accept it, the rest of Montecristo works as usual."
+msgstr ""
+
+#: src/app/license_3d.cpp:179
+msgid "Read the licence"
+msgstr ""
+
+#: src/app/license_3d.cpp:186
+msgid "Not now"
+msgstr ""
+
+#: src/app/license_3d.cpp:187
+msgid "Montecristo will ask again the next time you start it"
+msgstr ""
+
+#: src/app/license_3d.cpp:188
+msgid "Accept and show the 3D"
+msgstr ""
+
+#: src/render3d/gl3d.cpp:1025 src/worker/worker_3d.cpp:1170
+#, c-format
+msgid "Component %zu"
+msgstr ""
+
+#: src/render3d/gl3d.cpp:1746
+msgid "Drag to resize the 3D view; double-click to restore the original size"
+msgstr ""
+
+#: src/render3d/gl3d.cpp:1885 src/render3d/gl3d.cpp:1886
+msgid "3D tools"
+msgstr ""
+
+#: src/render3d/gl3d.cpp:3268
+msgid "Pause"
+msgstr ""
+
+#: src/render3d/gl3d.cpp:3268 src/render3d/gl3d.cpp:4823
+msgid "Play"
+msgstr ""
+
+#: src/render3d/gl3d.cpp:3269
+msgid "Pause the animation"
+msgstr ""
+
+#: src/render3d/gl3d.cpp:3269 src/render3d/gl3d.cpp:4823
+msgid "Play the animation"
+msgstr ""
+
+#: src/render3d/gl3d.cpp:3571
+msgid "Reset zoom to 100%"
+msgstr ""
+
+#: src/render3d/gl3d.cpp:3689
+msgid "Not available yet"
+msgstr ""
+
+#: src/render3d/gl3d.cpp:4004
+msgid "Isolate"
+msgstr ""
+
+#: src/render3d/gl3d.cpp:4005
+msgid "Zoom to"
+msgstr ""
+
+#: src/render3d/gl3d.cpp:4006
+msgid "Hide"
+msgstr ""
+
+#: src/render3d/gl3d.cpp:4007 src/render3d/gl3d.cpp:4576
+msgid "Show all"
+msgstr ""
+
+#: src/render3d/gl3d.cpp:4021 src/render3d/gl3d.cpp:4178
+msgid "Opacity"
+msgstr ""
+
+#: src/render3d/gl3d.cpp:4023
+msgid "Color..."
+msgstr ""
+
+#: src/render3d/gl3d.cpp:4024
+msgid "Reset appearance"
+msgstr ""
+
+#: src/render3d/gl3d.cpp:4096
+msgid "Select a component in the list or click it in the model."
+msgstr ""
+
+#: src/render3d/gl3d.cpp:4106
+msgid "Type"
+msgstr ""
+
+#: src/render3d/gl3d.cpp:4106
+msgid "Part"
+msgstr ""
+
+#: src/render3d/gl3d.cpp:4106
+msgid "Group"
+msgstr ""
+
+#: src/render3d/gl3d.cpp:4108
+msgid "Points"
+msgstr ""
+
+#: src/render3d/gl3d.cpp:4109
+msgid "Lines"
+msgstr ""
+
+#: src/render3d/gl3d.cpp:4114
+msgid "Parent"
+msgstr ""
+
+#: src/render3d/gl3d.cpp:4118
+msgid "Children"
+msgstr ""
+
+#: src/render3d/gl3d.cpp:4119
+msgid "in total"
+msgstr ""
+
+#: src/render3d/gl3d.cpp:4123
+msgid "Triangles in subtree"
+msgstr ""
+
+#: src/render3d/gl3d.cpp:4148 src/render3d/gl3d.cpp:4149
+#: src/render3d/gl3d.cpp:4150
+msgid "Size"
+msgstr ""
+
+#: src/render3d/gl3d.cpp:4151
+msgid "Diagonal"
+msgstr ""
+
+#: src/render3d/gl3d.cpp:4173
+msgid "Surface area"
+msgstr ""
+
+#: src/render3d/gl3d.cpp:4174
+msgid "Volume"
+msgstr ""
+
+#: src/render3d/gl3d.cpp:4300
+msgid "Triangles in this component's mesh (its own geometry, without children)"
+msgstr ""
+
+#: src/render3d/gl3d.cpp:4422 src/render3d/gl3d.cpp:4719
+#, c-format
+msgid "View %u"
+msgstr ""
+
+#: src/render3d/gl3d.cpp:4438
+msgid "Model views"
+msgstr ""
+
+#: src/render3d/gl3d.cpp:4444
+msgid "Choose a view"
+msgstr ""
+
+#: src/render3d/gl3d.cpp:4494
+msgid "Object data"
+msgstr ""
+
+#: src/render3d/gl3d.cpp:4499
+msgid ""
+"When the file declares its unit, measurements use the most readable one (µm, "
+"mm, m, km); otherwise they are in the model's units. The volume is exact "
+"only for closed surfaces (solids)."
+msgstr ""
+
+#: src/render3d/gl3d.cpp:4512
+msgid "3D component tree"
+msgstr ""
+
+#: src/render3d/gl3d.cpp:4548
+#, c-format
+msgid "%u component"
+msgid_plural "%u components"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/render3d/gl3d.cpp:4549
+msgid "Components"
+msgstr ""
+
+#: src/render3d/gl3d.cpp:4576
+msgid "Show all components"
+msgstr ""
+
+#: src/render3d/gl3d.cpp:4588
+msgid "Hide all"
+msgstr ""
+
+#: src/render3d/gl3d.cpp:4588
+msgid "Hide all components"
+msgstr ""
+
+#: src/render3d/gl3d.cpp:4600
+msgid "Expand all"
+msgstr ""
+
+#: src/render3d/gl3d.cpp:4606
+msgid "Collapse all"
+msgstr ""
+
+#: src/render3d/gl3d.cpp:4633
+msgid "No separate sub-components found in the model."
+msgstr ""
+
+#: src/render3d/gl3d.cpp:4637
+#, c-format
+msgid "Main mesh: %u vertices, %u faces"
+msgstr ""
+
+#: src/render3d/gl3d.cpp:4664
+msgid "Home"
+msgstr ""
+
+#: src/render3d/gl3d.cpp:4664
+msgid "Reset to default view"
+msgstr ""
+
+#: src/render3d/gl3d.cpp:4671
+msgid "Navigation mode (Rotate / Pan)"
+msgstr ""
+
+#: src/render3d/gl3d.cpp:4681
+msgid "Rotate"
+msgstr ""
+
+#: src/render3d/gl3d.cpp:4683
+msgid "Pan (Move)"
+msgstr ""
+
+#: src/render3d/gl3d.cpp:4703
+msgid "Views"
+msgstr ""
+
+#: src/render3d/gl3d.cpp:4704
+msgid "Views defined in the PDF"
+msgstr ""
+
+#. TRANSLATORS: abbreviation of "isometric" on the 3D view preset button.
+#: src/render3d/gl3d.cpp:4739
+msgid "Iso"
+msgstr ""
+
+#: src/render3d/gl3d.cpp:4740
+msgid "X-axis view"
+msgstr ""
+
+#: src/render3d/gl3d.cpp:4741
+msgid "Y-axis view"
+msgstr ""
+
+#: src/render3d/gl3d.cpp:4742
+msgid "Z-axis view"
+msgstr ""
+
+#: src/render3d/gl3d.cpp:4743
+msgid "Isometric view"
+msgstr ""
+
+#: src/render3d/gl3d.cpp:4759
+msgid "Render mode"
+msgstr ""
+
+#: src/render3d/gl3d.cpp:4770
+msgid "Shaded"
+msgstr ""
+
+#: src/render3d/gl3d.cpp:4771
+msgid "Solid"
+msgstr ""
+
+#: src/render3d/gl3d.cpp:4772
+msgid "Transparent"
+msgstr ""
+
+#: src/render3d/gl3d.cpp:4773
+msgid "Solid wireframe"
+msgstr ""
+
+#: src/render3d/gl3d.cpp:4774
+msgid "Wireframe"
+msgstr ""
+
+#: src/render3d/gl3d.cpp:4775
+msgid "Shaded wireframe"
+msgstr ""
+
+#: src/render3d/gl3d.cpp:4776
+msgid "Hidden wireframe"
+msgstr ""
+
+#: src/render3d/gl3d.cpp:4778
+msgid "Shaded vertices"
+msgstr ""
+
+#: src/render3d/gl3d.cpp:4779
+msgid "Bounding box"
+msgstr ""
+
+#: src/render3d/gl3d.cpp:4789
+msgid "Transparent bounding box"
+msgstr ""
+
+#: src/render3d/gl3d.cpp:4790
+msgid "Transparent bounding box outline"
+msgstr ""
+
+#: src/render3d/gl3d.cpp:4791
+msgid "Solid outline"
+msgstr ""
+
+#: src/render3d/gl3d.cpp:4792
+msgid "Illustration"
+msgstr ""
+
+#: src/render3d/gl3d.cpp:4793
+msgid "Shaded illustration"
+msgstr ""
+
+#: src/render3d/gl3d.cpp:4805
+msgid "Toggle light shading"
+msgstr ""
+
+#: src/render3d/gl3d.cpp:4813
+msgid "Tree"
+msgstr ""
+
+#: src/render3d/gl3d.cpp:4813
+msgid "3D component tree (Model Tree)"
+msgstr ""
+
+#: src/render3d/gl3d.cpp:4830
+msgid "Animation time"
+msgstr ""
+
+#: src/render3d/gl3d.cpp:4845
+#, c-format
+msgid "Download the 3D model (.%s)"
+msgstr ""
+
+#: src/render3d/gl3d.cpp:4847
+msgid "Download"
+msgstr ""
+
+#: src/render3d/gl3d.cpp:4862
+msgid "Mode: Pan"
+msgstr ""
+
+#: src/render3d/gl3d.cpp:4862
+msgid "Mode: Rotate"
+msgstr ""
+
+#: src/render3d/gl3d.cpp:4875
+msgid "Light: off (flat colors)"
+msgstr ""
+
+#: src/render3d/gl3d.cpp:4878
+msgid "Light: default light"
+msgstr ""
+
+#: src/render3d/gl3d.cpp:4881
+msgid "Light: lighting scheme of the PDF view"
+msgstr ""
+
+#: src/render3d/gl3d.cpp:4882
+msgid "Light: lights of the 3D model"
+msgstr ""
+
+#: src/worker/worker_3d.cpp:541
+msgid "the RichMedia annotation does not contain any readable 3D asset"
+msgstr ""
+
+#: src/worker/worker_3d.cpp:588
+#, c-format
+msgid ""
+"the 3D asset exceeds the limit of %u MiB once decompressed and was not loaded"
+msgstr ""
+
+#: src/worker/worker_3d.cpp:589
+#, c-format
+msgid ""
+"the /3DD stream exceeds the limit of %u MiB once decompressed and was not "
+"loaded"
+msgstr ""
+
+#: src/worker/worker_3d.cpp:592
+msgid "insufficient memory to read the 3D asset"
+msgstr ""
+
+#: src/worker/worker_3d.cpp:593 src/worker/worker_3d.cpp:828
+msgid "insufficient memory to read the /3DD stream"
+msgstr ""
+
+#: src/worker/worker_3d.cpp:599
+msgid "the 3D asset is present but empty (0 bytes)"
+msgstr ""
+
+#: src/worker/worker_3d.cpp:600
+msgid "the /3DD stream is present but empty (0 bytes)"
+msgstr ""
+
+#: src/worker/worker_3d.cpp:603
+#, c-format
+msgid ""
+"the 3D models of this document exceed %u MiB in total; this one was not "
+"loaded"
+msgstr ""
+
+#: src/worker/worker_3d.cpp:639
+#, c-format
+msgid "unable to read the 3D asset from the PDF: %s"
+msgstr ""
+
+#: src/worker/worker_3d.cpp:640
+#, c-format
+msgid "unable to read the /3DD stream from the PDF: %s"
+msgstr ""
+
+#: src/worker/worker_3d.cpp:641 src/worker/worker_3d.cpp:1025
+#: src/worker/worker_3d.cpp:1073
+msgid "unknown reason"
+msgstr ""
+
+#: src/worker/worker_3d.cpp:673
+#, c-format
+msgid ""
+"the model is in format %s, which this viewer cannot read (supported formats: "
+"U3D/ECMA-363 and PRC/ISO 14739)"
+msgstr ""
+
+#: src/worker/worker_3d.cpp:675
+msgid "unknown"
+msgstr ""
+
+#: src/worker/worker_3d.cpp:679
+msgid ""
+"the 3D annotation does not contain any model (/3DD missing or not a stream)"
+msgstr ""
+
+#: src/worker/worker_3d.cpp:822
+#, c-format
+msgid ""
+"the %s reader process sent a response larger than %u MiB, which was discarded"
+msgstr ""
+
+#: src/worker/worker_3d.cpp:827
+msgid "the /3DD stream is empty: there is no model to read"
+msgstr ""
+
+#: src/worker/worker_3d.cpp:829
+msgid "incomplete read of the temporary file with the model data"
+msgstr ""
+
+#: src/worker/worker_3d.cpp:830
+msgid "unable to open the temporary file with the U3D data"
+msgstr ""
+
+#: src/worker/worker_3d.cpp:831
+msgid "unable to open the temporary file with the PRC data"
+msgstr ""
+
+#: src/worker/worker_3d.cpp:845
+#, c-format
+msgid "unable to start the U3D reader process (%s): %s"
+msgstr ""
+
+#: src/worker/worker_3d.cpp:846
+#, c-format
+msgid "communication with the U3D reader process failed: %s"
+msgstr ""
+
+#: src/worker/worker_3d.cpp:847
+#, c-format
+msgid ""
+"reading the U3D file exceeded %ds and was interrupted (file too large/"
+"complex, or a loop in the decoder)"
+msgstr ""
+
+#: src/worker/worker_3d.cpp:848
+#, c-format
+msgid ""
+"reading the U3D file failed: %s (signal %d). The file is likely corrupt or "
+"uses a part of the format the decoder does not handle; the rest of the "
+"document was not affected."
+msgstr ""
+
+#: src/worker/worker_3d.cpp:850
+#, c-format
+msgid "the U3D reader process terminated with no result (code %d)"
+msgstr ""
+
+#: src/worker/worker_3d.cpp:851
+msgid "the U3D reader process returned no data"
+msgstr ""
+
+#: src/worker/worker_3d.cpp:852
+msgid "response from the U3D reader process too short or empty"
+msgstr ""
+
+#: src/worker/worker_3d.cpp:853
+msgid ""
+"inconsistent response from the U3D reader process (unexpected mesh size)"
+msgstr ""
+
+#: src/worker/worker_3d.cpp:854
+msgid "U3D mesh extraction failed (no reason reported by the reader process)"
+msgstr ""
+
+#: src/worker/worker_3d.cpp:860
+#, c-format
+msgid "unable to start the PRC reader process (%s): %s"
+msgstr ""
+
+#: src/worker/worker_3d.cpp:861
+#, c-format
+msgid "communication with the PRC reader process failed: %s"
+msgstr ""
+
+#: src/worker/worker_3d.cpp:862
+#, c-format
+msgid ""
+"reading the PRC file exceeded %ds and was interrupted (file too large/"
+"complex, or a loop in the decoder)"
+msgstr ""
+
+#: src/worker/worker_3d.cpp:863
+#, c-format
+msgid ""
+"reading the PRC file failed: %s (signal %d). The file is likely corrupt or "
+"uses a part of the format the decoder does not handle; the rest of the "
+"document was not affected."
+msgstr ""
+
+#: src/worker/worker_3d.cpp:865
+#, c-format
+msgid "the PRC reader process terminated with no result (code %d)"
+msgstr ""
+
+#: src/worker/worker_3d.cpp:866
+msgid "the PRC reader process returned no data"
+msgstr ""
+
+#: src/worker/worker_3d.cpp:867
+msgid "response from the PRC reader process too short or empty"
+msgstr ""
+
+#: src/worker/worker_3d.cpp:868
+msgid ""
+"inconsistent response from the PRC reader process (unexpected mesh size)"
+msgstr ""
+
+#: src/worker/worker_3d.cpp:944
+msgid "insufficient memory for the response"
+msgstr ""
+
+#: src/worker/worker_3d.cpp:987
+msgid "unable to create the temporary file for isolated reading"
+msgstr ""
+
+#: src/worker/worker_3d.cpp:1190
+#, c-format
+msgid "the U3D reader process sent a %ux%u texture, over the %ux%u limit"
+msgstr ""
+
+#: src/worker/worker_3d.cpp:1194 src/worker/worker_3d.cpp:1625
+#: src/worker/worker_3d.cpp:1720
+msgid "insufficient memory for the extracted mesh"
+msgstr ""
+
+#: src/worker/worker_3d.cpp:1374
+#, c-format
+msgid ""
+"reading this 3D model already exceeded the time limit %u times and was not "
+"retried"
+msgstr ""
+
+#: src/worker/worker_3d.cpp:1377
+#, c-format
+msgid ""
+"not read: %u 3D models of this document in a row exceeded the time limit"
+msgstr ""
+
+#: src/worker/worker_3d.cpp:1382
+msgid "3D modules not enabled: their licence was not accepted"
+msgstr ""
+
+#: src/worker/worker_3d.cpp:1469
+msgid "the 3D model data is no longer available"
+msgstr ""
+
+#: src/worker/worker_3d.cpp:1554
+msgid ""
+"the model contains only exact geometry (B-rep) without triangles, and the "
+"viewer cannot compute them yet"
+msgstr ""
+
+#: src/worker/worker_3d.cpp:1559
+#, c-format
+msgid ""
+"the 3D model is too large: reading it needs more than the %u MiB of memory "
+"allowed to the PRC reader"
+msgstr ""
+
+#: src/worker/worker_3d.cpp:1562
+msgid "the PRC file is corrupt or uses an unsupported structure"
+msgstr ""
+
+#: src/worker/worker_3d.cpp:1569
+msgid "the 3D model has faces but no vertices"
+msgstr ""
+
+#: src/model/tab_forms.cpp:391
+msgid "The path is longer than this field allows"
+msgstr ""
+
+#: src/model/tab_forms.cpp:408
+msgid "Select a file"
+msgstr ""
+
+#: src/model/tab_forms.cpp:637
+msgid "Custom value..."
+msgstr ""
+
+#: src/model/tab_forms.cpp:842
+msgid "This button requests printing: not allowed (Settings > Security)"
+msgstr ""
+
+#: src/model/tab_forms.cpp:843
+msgid "This button requests saving a copy: not allowed (Settings > Security)"
+msgstr ""
+
+#: src/model/tab_forms.cpp:885
+#, c-format
+msgid ""
+"This button sends the form's data to %s: this viewer never sends data over "
+"the network"
+msgstr ""
+
+#: src/model/tab_forms.cpp:889
+#, c-format
+msgid ""
+"This button sends the form's data over the network: this viewer never does "
+"that"
+msgstr ""
+
+#: src/worker/worker_forms_js.cpp:696
+msgid ""
+"A script in this form took too long or used too much memory, so it was "
+"stopped. JavaScript is now turned off for this document until it is "
+"reopened; the fields can still be filled in."
+msgstr ""
+
+#: src/tools/annot_bar.cpp:130
+msgid "Cannot open the image"
+msgstr ""
+
+#: src/tools/annot_bar.cpp:193
+msgid "Select"
+msgstr ""
+
+#: src/tools/annot_bar.cpp:203
+msgid "Pen (freehand stroke)"
+msgstr ""
+
+#: src/tools/annot_bar.cpp:204
+msgid "Highlighter (translucent freehand stroke)"
+msgstr ""
+
+#: src/tools/annot_bar.cpp:206
+msgid "Eraser (delete annotations)"
+msgstr ""
+
+#: src/tools/annot_bar.cpp:216
+msgid "Rectangle"
+msgstr ""
+
+#: src/tools/annot_bar.cpp:217
+msgid "Ellipse"
+msgstr ""
+
+#: src/tools/annot_bar.cpp:218
+msgid "Line"
+msgstr ""
+
+#: src/tools/annot_bar.cpp:219
+msgid "Arrow"
+msgstr ""
+
+#: src/tools/annot_bar.cpp:220
+msgid "Polygon"
+msgstr ""
+
+#: src/tools/annot_bar.cpp:221
+msgid "Cloud"
+msgstr ""
+
+#: src/tools/annot_bar.cpp:222
+msgid "Polyline"
+msgstr ""
+
+#: src/tools/annot_bar.cpp:223
+msgid "Sticky note"
+msgstr ""
+
+#: src/tools/annot_bar.cpp:224
+msgid "Free text on the page"
+msgstr ""
+
+#: src/tools/annot_bar.cpp:238 src/tools/annot_bar.cpp:521
+msgid "Add image"
+msgstr ""
+
+#: src/tools/annot_bar.cpp:244
+msgid "Link (text that opens a web or e-mail address)"
+msgstr ""
+
+#: src/tools/annot_bar.cpp:256
+msgid "Annotation color"
+msgstr ""
+
+#: src/tools/annot_bar.cpp:278 src/tools/organize_bar.cpp:147
+msgid "Undo (Ctrl+Z)"
+msgstr ""
+
+#: src/tools/annot_bar.cpp:281
+msgid "Redo (Ctrl+Shift+Z / Ctrl+Y)"
+msgstr ""
+
+#: src/tools/annot_bar.cpp:292
+msgid "Watermark (semi-transparent text on the pages)"
+msgstr ""
+
+#: src/tools/annot_bar.cpp:295
+msgid "Clear all annotations"
+msgstr ""
+
+#: src/tools/annot_bar.cpp:308
+msgid "Embed annotations into content (irreversible)"
+msgstr ""
+
+#: src/tools/annot_bar.cpp:340
+msgid "Close the annotation bar (Ctrl+Shift+A)"
+msgstr ""
+
+#: src/tools/annot_bar.cpp:504
+msgid "Add link"
+msgstr ""
+
+#: src/tools/annot_bar.cpp:560
+msgid "Clear all annotations in this document?"
+msgstr ""
+
+#: src/tools/annot_bar.cpp:561
+msgid ""
+"This also applies to annotations already saved in the PDF once \"Save\" has "
+"been pressed."
+msgstr ""
+
+#: src/tools/annot_bar.cpp:562
+msgid "Clear"
+msgstr ""
+
+#: src/tools/annot_bar.cpp:582
+msgid "Embed all annotations into the document's content?"
+msgstr ""
+
+#: src/tools/annot_bar.cpp:584
+msgid ""
+"Irreversible operation: every stroke, note, free text, highlight, and "
+"watermark becomes a permanent part of the page, like the document's original "
+"text - it will no longer be possible to select, edit, or remove them "
+"individually in this or other apps."
+msgstr ""
+
+#: src/tools/annot_bar.cpp:587
+msgid "Embed"
+msgstr ""
+
+#: src/ui/markup_style_bar.cpp:339
+msgid "Line Width"
+msgstr ""
+
+#: src/ui/markup_style_bar.cpp:404
+msgid "Thickness"
+msgstr ""
+
+#: src/dialogs/watermark_dialog.cpp:177
+msgid "Watermark"
+msgstr ""
+
+#: src/dialogs/watermark_dialog.cpp:209
+msgid "e.g. DRAFT, CONFIDENTIAL, COPY..."
+msgstr ""
+
+#: src/dialogs/watermark_dialog.cpp:210
+msgid "Text"
+msgstr ""
+
+#: src/dialogs/watermark_dialog.cpp:216
+msgid "Helvetica"
+msgstr ""
+
+#: src/dialogs/watermark_dialog.cpp:216
+msgid "Helvetica Bold"
+msgstr ""
+
+#: src/dialogs/watermark_dialog.cpp:216
+msgid "Times Roman"
+msgstr ""
+
+#: src/dialogs/watermark_dialog.cpp:216
+msgid "Courier"
+msgstr ""
+
+#: src/dialogs/watermark_dialog.cpp:221
+msgid "Font"
+msgstr ""
+
+#: src/dialogs/watermark_dialog.cpp:225
+msgid "Size (pt)"
+msgstr ""
+
+#: src/dialogs/watermark_dialog.cpp:229
+msgid "Scale to the page (the size applies to an A4 page)"
+msgstr ""
+
+#: src/dialogs/watermark_dialog.cpp:234
+msgid "Watermark color"
+msgstr ""
+
+#: src/dialogs/watermark_dialog.cpp:250
+msgid "Opacity (%)"
+msgstr ""
+
+#: src/dialogs/watermark_dialog.cpp:254
+msgid "Rotation (°)"
+msgstr ""
+
+#: src/dialogs/watermark_dialog.cpp:256
+msgid "Repeat as a tiled pattern"
+msgstr ""
+
+#: src/dialogs/watermark_dialog.cpp:260
+msgid "Sparse"
+msgstr ""
+
+#: src/dialogs/watermark_dialog.cpp:260
+msgid "Medium"
+msgstr ""
+
+#: src/dialogs/watermark_dialog.cpp:260
+msgid "Dense"
+msgstr ""
+
+#: src/dialogs/watermark_dialog.cpp:265
+msgid "Density"
+msgstr ""
+
+#: src/dialogs/watermark_dialog.cpp:268
+msgid "All pages"
+msgstr ""
+
+#: src/dialogs/watermark_dialog.cpp:268
+msgid "Current page only"
+msgstr ""
+
+#: src/dialogs/watermark_dialog.cpp:268
+msgid "Custom range"
+msgstr ""
+
+#: src/dialogs/watermark_dialog.cpp:272
+msgid "Pages"
+msgstr ""
+
+#: src/dialogs/watermark_dialog.cpp:275
+msgid "e.g. 1-3,5,8-9"
+msgstr ""
+
+#: src/dialogs/watermark_dialog.cpp:279
+msgid "Range"
+msgstr ""
+
+#: src/dialogs/watermark_dialog.cpp:285
+msgid ""
+"The watermark is drawn into the page and cannot be selected or searched. To "
+"make it removable only by retouching the image, after saving use Optimize "
+"PDF > Convert pages to images."
+msgstr ""
+
+#: src/dialogs/watermark_dialog.cpp:298
+msgid "Remove watermark"
+msgstr ""
+
+#: src/dialogs/link_dialog.cpp:89
+msgid "OK"
+msgstr ""
+
+#: src/dialogs/link_dialog.cpp:91
+msgid "Text shown on the page"
+msgstr ""
+
+#: src/dialogs/link_dialog.cpp:92
+msgid "Web or e-mail address"
+msgstr ""
+
+#: src/tools/organize_bar.cpp:80
+#, c-format
+msgid "%d of %d page selected"
+msgid_plural "%d of %d pages selected"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/tools/organize_bar.cpp:81
+#, c-format
+msgid "%d page"
+msgid_plural "%d pages"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/tools/organize_bar.cpp:141
+msgid "Rotate left (Ctrl+Shift+R)"
+msgstr ""
+
+#: src/tools/organize_bar.cpp:143
+msgid "Rotate right (Ctrl+R)"
+msgstr ""
+
+#: src/tools/organize_bar.cpp:145
+msgid "Duplicate (Ctrl+D)"
+msgstr ""
+
+#: src/tools/organize_bar.cpp:146
+msgid "Delete (Delete)"
+msgstr ""
+
+#: src/tools/organize_bar.cpp:148
+msgid "Redo (Ctrl+Y)"
+msgstr ""
+
+#: src/tools/organize_bar.cpp:150
+msgid "Reverse order (selected pages, or all)"
+msgstr ""
+
+#: src/tools/organize_bar.cpp:152
+msgid "Crop or add margin"
+msgstr ""
+
+#: src/tools/organize_bar.cpp:155 src/model/organize_ops.cpp:1580
+msgid "Insert blank page"
+msgstr ""
+
+#: src/tools/organize_bar.cpp:165
+msgid "Select pages"
+msgstr ""
+
+#: src/tools/organize_bar.cpp:166
+msgid "All pages (Ctrl+A)"
+msgstr ""
+
+#: src/tools/organize_bar.cpp:167
+msgid "Odd pages"
+msgstr ""
+
+#: src/tools/organize_bar.cpp:168
+msgid "Even pages"
+msgstr ""
+
+#: src/tools/organize_bar.cpp:169
+msgid "None (Esc)"
+msgstr ""
+
+#: src/tools/organize_bar.cpp:170
+msgid "Merge PDF"
+msgstr ""
+
+#: src/tools/organize_bar.cpp:171
+msgid "At the beginning..."
+msgstr ""
+
+#: src/tools/organize_bar.cpp:172
+msgid "At the end..."
+msgstr ""
+
+#: src/tools/organize_bar.cpp:173
+msgid "Export pages"
+msgstr ""
+
+#: src/tools/organize_bar.cpp:174
+msgid "To PDF..."
+msgstr ""
+
+#: src/tools/organize_bar.cpp:175
+msgid "To images..."
+msgstr ""
+
+#: src/tools/organize_bar.cpp:214
+msgid "Close the Organize bar"
+msgstr ""
+
+#: src/tools/organize_bar.cpp:285
+msgid "The document has unsaved changes."
+msgstr ""
+
+#: src/tools/organize_bar.cpp:286
+msgid "To organize the pages it must be saved first."
+msgstr ""
+
+#: src/tools/organize_bar.cpp:287
+msgid "Save and continue"
+msgstr ""
+
+#: src/tools/organize_bar.cpp:405
+#, c-format
+msgid "Save the page changes to \"%s\"?"
+msgstr ""
+
+#: src/tools/organize_bar.cpp:409
+msgid ""
+"Outside the Organize bar the document is shown as it is on disk. Discard "
+"brings back the original pages."
+msgstr ""
+
+#: src/tools/organize_bar.cpp:411
+msgid "Stay"
+msgstr ""
+
+#: src/tools/organize_bar.cpp:411
+msgid "Discard"
+msgstr ""
+
+#: src/view/organize_dnd.cpp:512
+msgid "Only PDF files can be added to the pages."
+msgstr ""
+
+#: src/model/organize_ops.cpp:417
+msgid "This document is digitally signed"
+msgstr ""
+
+#: src/model/organize_ops.cpp:419
+msgid ""
+"Saving the page changes rewrites the file: the signatures will no longer be "
+"valid. Until you save, you can undo the changes or discard them."
+msgstr ""
+
+#: src/model/organize_ops.cpp:559
+msgid "Not enough memory to duplicate the pages."
+msgstr ""
+
+#: src/model/organize_ops.cpp:574
+msgid "At least one page must remain: deselect a page to keep."
+msgstr ""
+
+#: src/model/organize_ops.cpp:621
+msgid "The copied pages are not ready yet."
+msgstr ""
+
+#: src/model/organize_ops.cpp:641
+msgid "Not enough memory to paste the pages."
+msgstr ""
+
+#: src/model/organize_ops.cpp:661
+#, c-format
+msgid "Copy failed: %s"
+msgstr ""
+
+#: src/model/organize_ops.cpp:669
+#, c-format
+msgid "%d page copied"
+msgid_plural "%d pages copied"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/model/organize_ops.cpp:769
+msgid "Add a PDF at the end"
+msgstr ""
+
+#: src/model/organize_ops.cpp:769
+msgid "Add a PDF at the beginning"
+msgstr ""
+
+#: src/model/organize_ops.cpp:771 src/model/organize_ops.cpp:1005
+msgid "PDF documents"
+msgstr ""
+
+#: src/model/organize_ops.cpp:814
+#, c-format
+msgid "Unable to add \"%s\": %s"
+msgstr ""
+
+#: src/model/organize_ops.cpp:857
+msgid "Not enough memory to add the pages."
+msgstr ""
+
+#: src/model/organize_ops.cpp:860
+#, c-format
+msgid "%d page added from %s"
+msgid_plural "%d pages added from %s"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/model/organize_ops.cpp:863
+msgid "Blank page added"
+msgstr ""
+
+#: src/model/organize_ops.cpp:887
+#, c-format
+msgid "Export failed: %s"
+msgstr ""
+
+#: src/model/organize_ops.cpp:894
+#, c-format
+msgid "%d image saved in %s"
+msgid_plural "%d images saved in %s"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/model/organize_ops.cpp:896
+#, c-format
+msgid "Pages exported to %s"
+msgstr ""
+
+#: src/model/organize_ops.cpp:974
+#, c-format
+msgid "Export failed: the file is open in %s. Choose another name."
+msgstr ""
+
+#: src/model/organize_ops.cpp:999
+#, c-format
+msgid "%s-pages.pdf"
+msgstr ""
+
+#: src/model/organize_ops.cpp:1002
+msgid "Export pages to PDF"
+msgstr ""
+
+#: src/model/organize_ops.cpp:1122
+#, c-format
+msgid "%d file already exists in the folder"
+msgid_plural "%d files already exist in the folder"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/model/organize_ops.cpp:1125
+#, c-format
+msgid "For example \"%s\". Exporting replaces them."
+msgstr ""
+
+#: src/model/organize_ops.cpp:1166
+msgid "Export as images"
+msgstr ""
+
+#: src/model/organize_ops.cpp:1215
+#, c-format
+msgid "Export %d page as images"
+msgid_plural "Export %d pages as images"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/model/organize_ops.cpp:1232
+msgid "PPM (uncompressed)"
+msgstr ""
+
+#: src/model/organize_ops.cpp:1239
+msgid "JPEG quality"
+msgstr ""
+
+#: src/model/organize_ops.cpp:1243
+msgid "Custom"
+msgstr ""
+
+#: src/model/organize_ops.cpp:1257
+msgid "One file per page, numbered: name-001, name-002..."
+msgstr ""
+
+#: src/model/organize_ops.cpp:1268
+msgid "Export..."
+msgstr ""
+
+#: src/model/organize_ops.cpp:1400
+#, c-format
+msgid "Crop or add margin to %d page"
+msgid_plural "Crop or add margin to %d pages"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/model/organize_ops.cpp:1415
+msgid "Crop"
+msgstr ""
+
+#: src/model/organize_ops.cpp:1415
+msgid "Add margin"
+msgstr ""
+
+#: src/model/organize_ops.cpp:1418
+msgid "Action"
+msgstr ""
+
+#: src/model/organize_ops.cpp:1420
+msgid "Top (mm)"
+msgstr ""
+
+#: src/model/organize_ops.cpp:1420
+msgid "Right (mm)"
+msgstr ""
+
+#: src/model/organize_ops.cpp:1420
+msgid "Bottom (mm)"
+msgstr ""
+
+#: src/model/organize_ops.cpp:1420
+msgid "Left (mm)"
+msgstr ""
+
+#: src/model/organize_ops.cpp:1430
+msgid "Same on all sides"
+msgstr ""
+
+#: src/model/organize_ops.cpp:1435
+msgid "Delete the content outside the crop (cannot be undone after saving)"
+msgstr ""
+
+#: src/model/organize_ops.cpp:1440
+msgid ""
+"Sides as the page appears in the grid. Without deleting, the content outside "
+"a crop stays in the file, only hidden."
+msgstr ""
+
+#: src/model/organize_ops.cpp:1450
+msgid "Restore Page"
+msgstr ""
+
+#: src/model/organize_ops.cpp:1588
+msgid "Paste before"
+msgstr ""
+
+#: src/model/organize_ops.cpp:1589
+msgid "Paste after"
+msgstr ""
+
+#: src/model/organize_ops.cpp:1591
+msgid "Insert blank page before"
+msgstr ""
+
+#: src/model/organize_ops.cpp:1592
+msgid "Insert blank page after"
+msgstr ""
+
+#: src/model/organize_ops.cpp:1595
+msgid "Rotate left"
+msgstr ""
+
+#: src/model/organize_ops.cpp:1596
+msgid "Rotate right"
+msgstr ""
+
+#: src/model/organize_ops.cpp:1598
+msgid "Reverse order"
+msgstr ""
+
+#: src/model/organize_ops.cpp:1599
+msgid "Crop or add margin..."
+msgstr ""
+
+#: src/model/organize_ops.cpp:1601
+msgid "Export to PDF..."
+msgstr ""
+
+#: src/model/organize_ops.cpp:1602
+msgid "Export as images..."
+msgstr ""

@@ -1,0 +1,626 @@
+{
+  "annot-pen": {
+    "file": "annot-pen.svg",
+    "set": "tabler",
+    "icon": "pencil",
+    "label": "Penna"
+  },
+  "annot-highlight": {
+    "file": "annot-highlight.svg",
+    "set": "tabler",
+    "icon": "highlight",
+    "label": "Evidenziatore"
+  },
+  "annot-eraser": {
+    "file": "annot-eraser.svg",
+    "set": "tabler",
+    "icon": "eraser",
+    "label": "Gomma"
+  },
+  "annot-rect": {
+    "file": "annot-rect.svg",
+    "set": "tabler",
+    "icon": "rectangle",
+    "label": "Rettangolo"
+  },
+  "annot-ellipse": {
+    "file": "annot-ellipse.svg",
+    "set": "tabler",
+    "icon": "circle",
+    "label": "Ellisse"
+  },
+  "annot-line": {
+    "file": "annot-line.svg",
+    "set": "tabler",
+    "icon": "line",
+    "label": "Linea"
+  },
+  "annot-arrow": {
+    "file": "annot-arrow.svg",
+    "set": "tabler",
+    "icon": "arrow-up-right",
+    "label": "Freccia"
+  },
+  "annot-cloud": {
+    "file": "annot-cloud.svg",
+    "set": "montecristo",
+    "icon": "cloud-wavy",
+    "label": "Fumetto"
+  },
+  "annot-polygon": {
+    "file": "annot-polygon.svg",
+    "set": "tabler",
+    "icon": "polygon",
+    "label": "Poligono"
+  },
+  "annot-polyline": {
+    "file": "annot-polyline.svg",
+    "set": "tabler",
+    "icon": "timeline",
+    "label": "Polilinea"
+  },
+  "annot-note": {
+    "file": "annot-note.svg",
+    "set": "tabler",
+    "icon": "notes",
+    "label": "Nota"
+  },
+  "annot-link": {
+    "file": "annot-link.svg",
+    "set": "tabler",
+    "icon": "link",
+    "label": "Link"
+  },
+  "annot-freetext": {
+    "file": "annot-freetext.svg",
+    "set": "tabler",
+    "icon": "text-size",
+    "label": "Testo libero"
+  },
+  "annot-image": {
+    "file": "annot-image.svg",
+    "set": "tabler",
+    "icon": "photo-plus",
+    "label": "Aggiungi immagine"
+  },
+  "annot-color": {
+    "file": "annot-color.svg",
+    "set": "tabler",
+    "icon": "palette",
+    "label": "Colore personalizzato"
+  },
+  "annot-clear": {
+    "file": "annot-clear.svg",
+    "set": "tabler",
+    "icon": "trash",
+    "label": "Cancella tutte le annotazioni"
+  },
+  "annot-undo": {
+    "file": "annot-undo.svg",
+    "set": "tabler",
+    "icon": "arrow-back-up",
+    "label": "Annulla"
+  },
+  "annot-redo": {
+    "file": "annot-redo.svg",
+    "set": "tabler",
+    "icon": "arrow-forward-up",
+    "label": "Ripeti"
+  },
+  "annot-save": {
+    "file": "annot-save.svg",
+    "set": "tabler",
+    "icon": "device-floppy",
+    "label": "Salva annotazioni"
+  },
+  "ui-close": {
+    "file": "ui-close.svg",
+    "set": "tabler",
+    "icon": "x",
+    "label": "Chiudi (barre/pannelli/scheda)"
+  },
+  "ui-menu-hamburger": {
+    "file": "ui-menu-hamburger.svg",
+    "set": "tabler",
+    "icon": "menu-2",
+    "label": "Menu principale"
+  },
+  "ui-new-tab": {
+    "file": "ui-new-tab.svg",
+    "set": "tabler",
+    "icon": "plus",
+    "label": "Nuova scheda"
+  },
+  "ui-search": {
+    "file": "ui-search.svg",
+    "set": "tabler",
+    "icon": "search",
+    "label": "Cerca nel documento"
+  },
+  "ui-annotate": {
+    "file": "ui-annotate.svg",
+    "set": "tabler",
+    "icon": "writing",
+    "label": "Annota (apri/chiudi barra)"
+  },
+  "toc-toggle": {
+    "file": "toc-toggle.svg",
+    "set": "tabler",
+    "icon": "list-tree",
+    "label": "Indice documento"
+  },
+  "toc-expand": {
+    "file": "toc-expand.svg",
+    "set": "tabler",
+    "icon": "chevron-down",
+    "label": "Espandi/comprimi voce indice"
+  },
+  "nav-prev-page": {
+    "file": "nav-prev-page.svg",
+    "set": "tabler",
+    "icon": "chevron-left",
+    "label": "Pagina precedente"
+  },
+  "nav-next-page": {
+    "file": "nav-next-page.svg",
+    "set": "tabler",
+    "icon": "chevron-right",
+    "label": "Pagina successiva"
+  },
+  "zoom-in": {
+    "file": "zoom-in.svg",
+    "set": "tabler",
+    "icon": "zoom-in",
+    "label": "Aumenta zoom"
+  },
+  "zoom-out": {
+    "file": "zoom-out.svg",
+    "set": "tabler",
+    "icon": "zoom-out",
+    "label": "Riduci zoom"
+  },
+  "fit-width": {
+    "file": "fit-width.svg",
+    "set": "tabler",
+    "icon": "arrow-autofit-width",
+    "label": "Adatta larghezza"
+  },
+  "fit-page": {
+    "file": "fit-page.svg",
+    "set": "tabler",
+    "icon": "arrow-autofit-height",
+    "label": "Adatta pagina"
+  },
+  "search-prev": {
+    "file": "search-prev.svg",
+    "set": "tabler",
+    "icon": "chevron-up",
+    "label": "Risultato precedente"
+  },
+  "search-next": {
+    "file": "search-next.svg",
+    "set": "tabler",
+    "icon": "chevron-down",
+    "label": "Risultato successivo"
+  },
+  "menu-open": {
+    "file": "menu-open.svg",
+    "set": "tabler",
+    "icon": "file-import",
+    "label": "Apri..."
+  },
+  "menu-recent": {
+    "file": "menu-recent.svg",
+    "set": "tabler",
+    "icon": "history",
+    "label": "Recenti"
+  },
+  "menu-close-tab": {
+    "file": "menu-close-tab.svg",
+    "set": "tabler",
+    "icon": "x",
+    "label": "Chiudi scheda"
+  },
+  "menu-quit": {
+    "file": "menu-quit.svg",
+    "set": "tabler",
+    "icon": "door-exit",
+    "label": "Esci"
+  },
+  "menu-print": {
+    "file": "menu-print.svg",
+    "set": "tabler",
+    "icon": "printer",
+    "label": "Stampa"
+  },
+  "menu-fullscreen": {
+    "file": "menu-fullscreen.svg",
+    "set": "tabler",
+    "icon": "maximize",
+    "label": "Schermo intero"
+  },
+  "menu-move-window": {
+    "file": "menu-move-window.svg",
+    "set": "tabler",
+    "icon": "window-maximize",
+    "label": "Muovi in Nuova Finestra"
+  },
+  "menu-open-folder": {
+    "file": "menu-open-folder.svg",
+    "set": "tabler",
+    "icon": "folder-open",
+    "label": "Apri cartella contenitore"
+  },
+  "menu-save-as": {
+    "file": "menu-save-as.svg",
+    "set": "tabler",
+    "icon": "file-export",
+    "label": "Salva con nome..."
+  },
+  "menu-continuous-mode": {
+    "file": "menu-continuous-mode.svg",
+    "set": "tabler",
+    "icon": "layout-rows",
+    "label": "Modalità continua"
+  },
+  "menu-dual-mode": {
+    "file": "menu-dual-mode.svg",
+    "set": "tabler",
+    "icon": "columns",
+    "label": "Modalità affiancata (Dual)"
+  },
+  "menu-rotate-left": {
+    "file": "menu-rotate-left.svg",
+    "set": "tabler",
+    "icon": "rotate-2",
+    "label": "Ruota a sinistra"
+  },
+  "menu-rotate-right": {
+    "file": "menu-rotate-right.svg",
+    "set": "tabler",
+    "icon": "rotate-clockwise-2",
+    "label": "Ruota a destra"
+  },
+  "menu-properties": {
+    "file": "menu-properties.svg",
+    "set": "tabler",
+    "icon": "info-circle",
+    "label": "Proprietà documento"
+  },
+  "menu-settings": {
+    "file": "menu-settings.svg",
+    "set": "tabler",
+    "icon": "settings",
+    "label": "Impostazioni..."
+  },
+  "menu-shortcuts": {
+    "file": "menu-shortcuts.svg",
+    "set": "tabler",
+    "icon": "keyboard",
+    "label": "Scorciatoie da tastiera"
+  },
+  "menu-about": {
+    "file": "menu-about.svg",
+    "set": "tabler",
+    "icon": "notebook",
+    "label": "Informazioni sull'app"
+  },
+  "menu-recent-back": {
+    "file": "menu-recent-back.svg",
+    "set": "tabler",
+    "icon": "arrow-left",
+    "label": "Indietro (nel sottomenu Recenti)"
+  },
+  "annot-select": {
+    "file": "annot-select.svg",
+    "set": "tabler",
+    "icon": "pointer",
+    "label": "Seleziona (sposta/ridimensiona/ruota)"
+  },
+  "menu-copy": {
+    "file": "menu-copy.svg",
+    "set": "tabler",
+    "icon": "copy",
+    "label": "Copia (testo selezionato)"
+  },
+  "menu-paste": {
+    "file": "menu-paste.svg",
+    "set": "tabler",
+    "icon": "clipboard",
+    "label": "Incolla"
+  },
+  "menu-underline": {
+    "file": "menu-underline.svg",
+    "set": "tabler",
+    "icon": "underline",
+    "label": "Sottolinea (testo selezionato)"
+  },
+  "menu-strikeout": {
+    "file": "menu-strikeout.svg",
+    "set": "tabler",
+    "icon": "strikethrough",
+    "label": "Barra (testo selezionato)"
+  },
+  "menu-squiggly": {
+    "file": "menu-squiggly.svg",
+    "set": "tabler",
+    "icon": "wave-sine",
+    "label": "Sottolineatura ondulata (testo selezionato)"
+  },
+  "menu-copy-image": {
+    "file": "menu-copy-image.svg",
+    "set": "tabler",
+    "icon": "photo",
+    "label": "Copia immagine"
+  },
+  "menu-save-image": {
+    "file": "menu-save-image.svg",
+    "set": "tabler",
+    "icon": "download",
+    "label": "Salva immagine..."
+  },
+  "ui-protect": {
+    "file": "ui-protect.svg",
+    "set": "tabler",
+    "icon": "shield-lock",
+    "label": "Proteggi documento (apri/chiudi barra)"
+  },
+  "protect-set-password": {
+    "file": "protect-set-password.svg",
+    "set": "tabler",
+    "icon": "lock",
+    "label": "Imposta password"
+  },
+  "protect-change-password": {
+    "file": "protect-change-password.svg",
+    "set": "tabler",
+    "icon": "lock-cog",
+    "label": "Cambia password"
+  },
+  "protect-remove-password": {
+    "file": "protect-remove-password.svg",
+    "set": "tabler",
+    "icon": "lock-open",
+    "label": "Rimuovi password"
+  },
+  "protect-sign": {
+    "file": "protect-sign.svg",
+    "set": "custom",
+    "icon": null,
+    "label": "Firma digitale"
+  },
+  "protect-undercover": {
+    "file": "protect-undercover.svg",
+    "set": "custom",
+    "icon": null,
+    "label": "Sotto Copertura"
+  },
+  "sig-trusted": {
+    "file": "sig-trusted.svg",
+    "set": "custom",
+    "icon": null,
+    "label": "Firma fidata"
+  },
+  "sig-untrusted": {
+    "file": "sig-untrusted.svg",
+    "set": "custom",
+    "icon": null,
+    "label": "Firma non fidata"
+  },
+  "sig-unverifiable": {
+    "file": "sig-unverifiable.svg",
+    "set": "custom",
+    "icon": null,
+    "label": "Firma non verificabile"
+  },
+  "sig-altered": {
+    "file": "sig-altered.svg",
+    "set": "custom",
+    "icon": null,
+    "label": "Firma alterata"
+  },
+  "sig-changed": {
+    "file": "sig-changed.svg",
+    "set": "custom",
+    "icon": null,
+    "label": "Firma, documento modificato dopo"
+  },
+  "menu-pdf-source": {
+    "file": "menu-pdf-source.svg",
+    "set": "tabler",
+    "icon": "brackets-angle",
+    "label": "Apri Sorgente PDF"
+  },
+  "annot-watermark": {
+    "file": "annot-watermark.svg",
+    "set": "tabler",
+    "icon": "droplet",
+    "label": "Filigrana"
+  },
+  "annot-flatten": {
+    "file": "annot-flatten.svg",
+    "set": "tabler",
+    "icon": "stack-push",
+    "label": "Incorpora Annotazioni Nel Contenuto"
+  },
+  "view-3d-rotate": {
+    "file": "view-3d-rotate.svg",
+    "set": "custom",
+    "icon": null,
+    "label": "Rotazione (vista 3D)"
+  },
+  "view-3d-pan": {
+    "file": "view-3d-pan.svg",
+    "set": "custom",
+    "icon": null,
+    "label": "Pan (vista 3D)"
+  },
+  "view-3d-render": {
+    "file": "view-3d-render.svg",
+    "set": "custom",
+    "icon": null,
+    "label": "Modalità di rendering (vista 3D)"
+  },
+  "menu-performance": {
+    "file": "menu-performance.svg",
+    "set": "custom",
+    "icon": null,
+    "label": "Performance"
+  },
+  "tree-expand-all": {
+    "file": "tree-expand-all.svg",
+    "set": "custom",
+    "icon": "tree-expand-all",
+    "label": "Espandi tutti (albero componenti 3D)"
+  },
+  "tree-collapse-all": {
+    "file": "tree-collapse-all.svg",
+    "set": "custom",
+    "icon": "tree-collapse-all",
+    "label": "Comprimi tutti (albero componenti 3D)"
+  },
+  "light-3d-default": {
+    "file": "light-3d-default.svg",
+    "set": "custom",
+    "icon": null,
+    "label": "Luce: luce predefinita del viewer (vista 3D)"
+  },
+  "light-3d-off": {
+    "file": "light-3d-off.svg",
+    "set": "custom",
+    "icon": null,
+    "label": "Luce: spenta, colori piatti - sole barrato (vista 3D)"
+  },
+  "ui-organize": {
+    "file": "ui-organize.svg",
+    "set": "custom",
+    "icon": null,
+    "label": "Organizza pagine (apri/chiudi barra)"
+  },
+  "organize-duplicate": {
+    "file": "organize-duplicate.svg",
+    "set": "custom",
+    "icon": null,
+    "label": "Duplica pagine"
+  },
+  "organize-insert-pdf": {
+    "file": "organize-insert-pdf.svg",
+    "set": "custom",
+    "icon": null,
+    "label": "Aggiungi PDF (freccia che entra nel foglio)"
+  },
+  "organize-reverse": {
+    "file": "organize-reverse.svg",
+    "set": "custom",
+    "icon": null,
+    "label": "Inverti ordine delle pagine (freccia in giu' e freccia in su)"
+  },
+  "organize-blank-page": {
+    "file": "organize-blank-page.svg",
+    "set": "custom",
+    "icon": null,
+    "label": "Inserisci pagina vuota (foglio con il piu')"
+  },
+  "organize-export-pdf": {
+    "file": "organize-export-pdf.svg",
+    "set": "custom",
+    "icon": null,
+    "label": "Esporta pagine in PDF (freccia che esce dal foglio)"
+  },
+  "organize-export-image": {
+    "file": "organize-export-image.svg",
+    "set": "custom",
+    "icon": null,
+    "label": "Esporta pagine in immagini (freccia che esce dalla cornice)"
+  },
+  "organize-select": {
+    "file": "organize-select.svg",
+    "set": "custom",
+    "icon": null,
+    "label": "Seleziona pagine, bottone del menu (pagine 1 e 4 piene)"
+  },
+  "organize-select-odd": {
+    "file": "organize-select-odd.svg",
+    "set": "custom",
+    "icon": null,
+    "label": "Pagine dispari (1 e 3 piene)"
+  },
+  "organize-select-even": {
+    "file": "organize-select-even.svg",
+    "set": "custom",
+    "icon": null,
+    "label": "Pagine pari (2 e 4 piene)"
+  },
+  "organize-select-none": {
+    "file": "organize-select-none.svg",
+    "set": "custom",
+    "icon": null,
+    "label": "Nessuna pagina (quattro contorni)"
+  },
+  "organize-select-all": {
+    "file": "organize-select-all.svg",
+    "set": "custom",
+    "icon": null,
+    "label": "Seleziona tutte le pagine (quattro pagine piene)"
+  },
+  "menu-bold": {
+    "file": "menu-bold.svg",
+    "set": "custom",
+    "icon": null,
+    "label": "Grassetto: una B piena con i due occhielli"
+  },
+  "menu-italic": {
+    "file": "menu-italic.svg",
+    "set": "custom",
+    "icon": null,
+    "label": "Corsivo: asta inclinata con le grazie sopra e sotto"
+  },
+  "menu-cut": {
+    "file": "menu-cut.svg",
+    "set": "custom",
+    "icon": null,
+    "label": "Taglia: forbici, due anelli e due lame incrociate"
+  },
+  "menu-font-size": {
+    "file": "menu-font-size.svg",
+    "set": "custom",
+    "icon": null,
+    "label": "Dimensione del font: una T grande e una T piccola"
+  },
+  "menu-select-all": {
+    "file": "menu-select-all.svg",
+    "set": "custom",
+    "icon": null,
+    "label": "Seleziona tutto: angoli di selezione attorno a tre righe di testo"
+  },
+  "menu-optimize": {
+    "file": "menu-optimize.svg",
+    "set": "custom",
+    "icon": null,
+    "label": "Ottimizza: un foglio con due frecce che stringono verso il centro"
+  },
+  "organize-crop": {
+    "file": "organize-crop.svg",
+    "set": "custom",
+    "icon": null,
+    "label": "Ritaglia o aggiungi margine: due angoli a L che si incrociano"
+  },
+  "menu-close-all-tabs": {
+    "file": "menu-close-all-tabs.svg",
+    "set": "custom",
+    "icon": null,
+    "label": "Chiudi tutte le schede: croce centrale in una scheda con altre due schede impilate dietro"
+  },
+  "menu-close-other-tabs": {
+    "file": "menu-close-other-tabs.svg",
+    "set": "custom",
+    "icon": null,
+    "label": "Chiudi le altre schede: croce centrale in una scheda, dietro la scheda piena che resta"
+  },
+  "menu-update": {
+    "file": "menu-update.svg",
+    "set": "custom",
+    "icon": null,
+    "label": "Nuova versione: freccia in su dentro un cerchio"
+  }
+}

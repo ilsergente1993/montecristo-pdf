@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24">
+  <!-- Tabler Icons (MIT), contorno a stroke-width 1.5 convertito in riempimento
+tags: [chevron, arrow, down, expand, dropdown, open, more, accordion, show, caret-down, arrow-down, direction, navigation, angle]
+category: Arrows
+version: "1.0"
+unicode: "ea5f"
+-->
+  <g fill="#2e3436"><path d="M6.53,8.47 L12,13.939 L17.47,8.47 Q17.689,8.25 18,8.25 Q18.311,8.25 18.53,8.47 Q18.75,8.689 18.75,9 Q18.75,9.311 18.53,9.53 L12.53,15.53 Q12.311,15.75 12,15.75 Q11.689,15.75 11.47,15.53 L5.47,9.53 Q5.25,9.311 5.25,9 Q5.25,8.689 5.47,8.47 Q5.689,8.25 6,8.25 Q6.311,8.25 6.53,8.47 Z" /></g></svg>

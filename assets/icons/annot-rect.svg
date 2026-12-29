@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24">
+  <!-- Tabler Icons (MIT), contorno a stroke-width 1.5 convertito in riempimento
+tags: [shape, geometry, box, frame, horizontal, rectangle]
+category: Shapes
+version: "1.27"
+unicode: "ed37"
+-->
+  <g fill="#2e3436"><path d="M2.25,7 Q2.25,4.25 5,4.25 L19,4.25 Q21.75,4.25 21.75,7 L21.75,17 Q21.75,19.75 19,19.75 L5,19.75 Q2.25,19.75 2.25,17 Z M3.75,7 L3.75,17 Q3.75,18.25 5,18.25 L19,18.25 Q20.25,18.25 20.25,17 L20.25,7 Q20.25,5.75 19,5.75 L5,5.75 Q3.75,5.75 3.75,7 Z" /></g></svg>

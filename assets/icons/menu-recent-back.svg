@@ -1,0 +1,8 @@
+<!--
+tags: [back, swipe, return, arrow, left, direction, pointer, navigation, flow, navigate]
+category: Arrows
+version: "1.0"
+unicode: "ea19"
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24">
+  <g fill="#2e3436"><path d="m 5,11 a 1,1 0 0 0 -1,1 1,1 0 0 0 1,1 h 14 a 1,1 0 0 0 1,-1 1,1 0 0 0 -1,-1 z" /><path d="m 5,11 a 1,1 0 0 0 -0.7070313,0.292969 1,1 0 0 0 0,1.414062 l 6.0000003,6 a 1,1 0 0 0 1.414062,0 1,1 0 0 0 0,-1.414062 l -5.9999998,-6 A 1,1 0 0 0 5,11 Z" /><path d="M 11,5 A 1,1 0 0 0 10.292969,5.2929687 L 4.2929687,11.292969 a 1,1 0 0 0 0,1.414062 1,1 0 0 0 1.4140625,0 L 11.707031,6.7070312 a 1,1 0 0 0 0,-1.4140625 A 1,1 0 0 0 11,5 Z" /></g></svg>

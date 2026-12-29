@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24">
+  <!--
+  Luce della vista 3D, luce predefinita del viewer: disco pieno con otto
+  raggi larghi, diverso dal sole ad anello del tema (luci del modello).
+  Disegnata a mano (16/10/2026), tracciati pieni (niente stroke: con GTK
+  4.20+ un'icona a tratto e' invisibile, vedi CMakeLists.txt). Commento dentro
+  <svg>: GTK riconosce il formato dai primi byte del file.
+  -->
+  <g fill="#2e3436">
+    <path d="M 12,6.4 A 5.6,5.6 0 1 0 12,17.6 A 5.6,5.6 0 1 0 12,6.4 Z" />
+    <path d="M 20.20,13.10 L 23.00,13.10 L 23.00,10.90 L 20.20,10.90 Z" />
+    <path d="M 17.02,18.58 L 19.00,20.56 L 20.56,19.00 L 18.58,17.02 Z" />
+    <path d="M 10.90,20.20 L 10.90,23.00 L 13.10,23.00 L 13.10,20.20 Z" />
+    <path d="M 5.42,17.02 L 3.44,19.00 L 5.00,20.56 L 6.98,18.58 Z" />
+    <path d="M 3.80,10.90 L 1.00,10.90 L 1.00,13.10 L 3.80,13.10 Z" />
+    <path d="M 6.98,5.42 L 5.00,3.44 L 3.44,5.00 L 5.42,6.98 Z" />
+    <path d="M 13.10,3.80 L 13.10,1.00 L 10.90,1.00 L 10.90,3.80 Z" />
+    <path d="M 18.58,6.98 L 20.56,5.00 L 19.00,3.44 L 17.02,5.42 Z" />
+  </g>
+</svg>

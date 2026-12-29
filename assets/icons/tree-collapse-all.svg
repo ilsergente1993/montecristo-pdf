@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24">
+  <!--
+  Disegnata a mano (09/10/2026), verticale dal 16/10/2026: due frecce che si
+  avvicinano dall'alto e dal basso = chiudi tutti i rami dell'albero
+  componenti 3D. Tracciati pieni, non stroke (con GTK 4.20+ un'icona a tratto
+  e' invisibile, vedi CMakeLists.txt). Commento dentro <svg>: vedi
+  tree-expand-all.svg.
+  -->
+  <g fill="#2e3436">
+    <path d="M 18,4 12,10 6,4 7.4,2.6 12,7.2 16.6,2.6 Z" />
+    <path d="M 18,20 16.6,21.4 12,16.8 7.4,21.4 6,20 12,14 Z" />
+  </g>
+</svg>

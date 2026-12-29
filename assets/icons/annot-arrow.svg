@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24">
+  <!-- Tabler Icons (MIT), contorno a stroke-width 1.5 convertito in riempimento
+tags: [direction, northeast, diagonal, external-link, open-in-new, trend, pointer, navigation, arrow, right]
+category: Arrows
+version: "1.0"
+unicode: "ea24"
+-->
+  <g fill="#2e3436"><path d="M17.53,7.53 L7.53,17.53 Q7.311,17.75 7,17.75 Q6.689,17.75 6.47,17.53 Q6.25,17.311 6.25,17 Q6.25,16.689 6.47,16.47 L16.47,6.47 Q16.689,6.25 17,6.25 Q17.311,6.25 17.53,6.47 Q17.75,6.689 17.75,7 Q17.75,7.311 17.53,7.53 Z" /><path d="M8,6.25 L17,6.25 Q17.311,6.25 17.53,6.47 Q17.75,6.689 17.75,7 L17.75,16 Q17.75,16.311 17.53,16.53 Q17.311,16.75 17,16.75 Q16.689,16.75 16.47,16.53 Q16.25,16.311 16.25,16 L16.25,7.75 L8,7.75 Q7.689,7.75 7.47,7.53 Q7.25,7.311 7.25,7 Q7.25,6.689 7.47,6.47 Q7.689,6.25 8,6.25 Z" /></g></svg>

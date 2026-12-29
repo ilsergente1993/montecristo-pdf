@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24">
+  <g fill="#2e3436">
+    <!-- Dial: thick semicircular band, outer radius 10, inner radius 7, centered on the pivot -->
+    <path d="M 2,14 A 10,10 0 0 1 22,14 L 19,14 A 7,7 0 0 0 5,14 Z" />
+    <!-- Needle: thin triangle from the pivot toward the upper-right of the dial -->
+    <path d="M 12.76,14.48 L 17,6 L 11.24,13.52 Z" />
+    <!-- Pivot -->
+    <path d="M 12,12.7 A 1.3,1.3 0 1 0 12,15.3 A 1.3,1.3 0 1 0 12,12.7 Z" />
+  </g>
+</svg>

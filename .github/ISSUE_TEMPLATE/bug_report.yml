@@ -1,0 +1,77 @@
+name: Bug report
+description: Something does not work, or a document does not open or looks wrong
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for the report. English or Italian are both fine.
+
+        **Issues are public.** Do not attach confidential documents or personal data. Report security vulnerabilities privately to ciao@montecristo-pdf.it, not here.
+  - type: input
+    id: version
+    attributes:
+      label: Montecristo version
+      description: Shown in the About window.
+      placeholder: "0.6.4"
+    validations:
+      required: true
+  - type: dropdown
+    id: variant
+    attributes:
+      label: Variant
+      options:
+        - Full
+        - Safe
+        - Both
+        - I don't know
+    validations:
+      required: true
+  - type: dropdown
+    id: package
+    attributes:
+      label: How did you install it?
+      options:
+        - Windows installer (.exe)
+        - Windows portable (.zip)
+        - Linux .deb package
+        - Built from source
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: os
+    attributes:
+      label: Operating system
+      description: Name and version. On Linux, add the desktop environment and whether it runs on Wayland or X11, if you know.
+      placeholder: "Windows 11 24H2, or Ubuntu 24.04, GNOME, Wayland"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: What happens, and how to reproduce it
+      placeholder: |
+        1. Open the attached file
+        2. Go to page 3
+        3. ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect instead?
+    validations:
+      required: true
+  - type: textarea
+    id: sample
+    attributes:
+      label: Sample file and screenshots
+      description: |
+        If the problem depends on a document, a sample file helps a lot. Drag it here; if GitHub refuses the file type, put it in a .zip first.
+        Attach only files you have the right to share and that contain nothing confidential. If you cannot share it, say which program created it, if you know.
+  - type: textarea
+    id: extra
+    attributes:
+      label: Anything else
+      description: Error messages, whether it worked in an earlier version, whether other PDF readers show the file correctly. Please describe the problem in words; code contributions are not accepted.

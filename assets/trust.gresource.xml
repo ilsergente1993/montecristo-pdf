@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gresources>
+  <gresource prefix="/org/pdfviewer/trust">
+    <file alias="eu-qualified-cas.pem" compressed="true">trust/eu-qualified-cas.pem</file>
+    <file alias="eu-tsa.pem" compressed="true">trust/eu-tsa.pem</file>
+    <file alias="eu-trust-list.ini">trust/eu-trust-list.ini</file>
+  </gresource>
+</gresources>

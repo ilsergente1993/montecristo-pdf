@@ -1,0 +1,34 @@
+Profilo colore CMYK: SWOP TR003 Coated #3
+=========================================
+
+Il profilo CMYK usato per convertire i colori DeviceCMYK dei documenti
+(application/engine/icc/cmyk.icc) e' il file SWOP_TR003_coated_3.icc distribuito
+con il progetto colord (https://www.freedesktop.org/software/colord/),
+non modificato.
+
+Fonte dei dati di caratterizzazione
+-----------------------------------
+
+CGATS TR 003, "Characterization Data for SWOP" (SWOP coated #3),
+NPES - The Association for Suppliers of Printing, Publishing and Converting
+Technologies, 2007. Questo Technical Report e' la fonte dei dati su cui si
+basa il profilo.
+
+Licenza
+-------
+
+Come dichiarato da colord (debian/copyright, "data/profiles/SWOP*"):
+
+  Copyright (c) 2012 Richard Hughes <richard@hughsie.com>
+  Licenza: CC0-1.0 (testo in icc-srgb-cc0.txt)
+
+  Copyright (c) 2007 NPES The Association for Suppliers of Printing,
+  Publishing and Converting Technologies
+  Licenza: NPES
+
+  Profiles, or other derivative work, based on these data may be distributed
+  with no further permissions from CGATS. However, this Technical Report must
+  be identified as the source of the characterization data.
+
+Il profilo stesso riporta: "This profile is free of known copyright
+restrictions".

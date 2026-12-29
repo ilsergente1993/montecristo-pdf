@@ -1,0 +1,16 @@
+# Line endings forced to LF for files that must stay byte-identical on every
+# platform. With core.autocrlf=true (Git for Windows' default) a checkout would
+# turn them into CRLF and:
+#  - the patches in engine/mupdf-patches/ would no longer apply to the MuPDF
+#    sources from the upstream tarball, which are LF
+#    (scripts/fetch_pdfengine.py fails with "patch does not apply");
+#  - shell scripts would not run (bash: $'\r': command not found);
+#  - the embedded EU trust list (assets/trust/) would no longer match the
+#    SHA-256 values written in eu-trust-list.ini.
+*.patch text eol=lf
+*.sh    text eol=lf
+*.py    text eol=lf
+assets/trust/** text eol=lf
+# PDF files are binary: xref offsets count bytes.
+*.pdf -text
+*.PDF -text

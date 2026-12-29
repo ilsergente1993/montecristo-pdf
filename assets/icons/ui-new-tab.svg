@@ -1,0 +1,8 @@
+<!--
+tags: [add, create, new, "+", plus, calculation, equation, more, increase, positive]
+category: Math
+version: "1.0"
+unicode: "eb0b"
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24">
+  <g fill="#2e3436"><path d="m 12,4 a 1,1 0 0 0 -1,1 v 14 a 1,1 0 0 0 1,1 1,1 0 0 0 1,-1 V 5 A 1,1 0 0 0 12,4 Z" /><path d="m 5,11 a 1,1 0 0 0 -1,1 1,1 0 0 0 1,1 h 14 a 1,1 0 0 0 1,-1 1,1 0 0 0 -1,-1 z" /></g></svg>

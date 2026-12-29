@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24">
+  <!-- Firma integra e fidata: anello con spunta. Disegnata a mano a riempimento (nessun set esterno, come annot-flatten):
+       anello con un segno dentro. Il colore lo mette il CSS (theme.cpp, .sig-*). -->
+  <g fill="#2e3436"><path d="M12,2 A10,10 0 1 1 12,22 A10,10 0 1 1 12,2 Z M12,4 A8,8 0 1 0 12,20 A8,8 0 1 0 12,4 Z" /><path d="M7.2,12.4 L8.6,11 L10.7,13.1 L15.4,8.4 L16.8,9.8 L10.7,15.9 Z" /></g></svg>

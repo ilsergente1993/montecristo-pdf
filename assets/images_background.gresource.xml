@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gresources>
+  <gresource prefix="/org/pdfviewer/images_background">
+    <file alias="montagna-neve.rgb" compressed="true">images_background/montagna-neve.rgb</file>
+  </gresource>
+</gresources>

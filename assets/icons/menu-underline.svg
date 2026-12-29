@@ -1,0 +1,8 @@
+<!--
+tags: [underscore, emphasis, horizontal, typography, underline, writing, font, character, word]
+category: Text
+version: "1.1"
+unicode: "eba2"
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24">
+  <g fill="#2e3436"><path d="M 7,4 A 1,1 0 0 0 6,5 v 5 c 0,3.301865 2.6981372,6 6,6 3.301863,0 6,-2.698135 6,-6 V 5 A 1,1 0 0 0 17,4 1,1 0 0 0 16,5 v 5 c 0,2.220986 -1.779015,4 -4,4 C 9.7790155,14 8,12.220986 8,10 V 5 A 1,1 0 0 0 7,4 Z" /><path d="m 5,18 a 1,1 0 0 0 -1,1 1,1 0 0 0 1,1 h 14 a 1,1 0 0 0 1,-1 1,1 0 0 0 -1,-1 z" /></g></svg>

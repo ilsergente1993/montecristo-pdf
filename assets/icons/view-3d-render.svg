@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24">
+  <g fill="#2e3436">
+    <!-- Top Face (Solid) -->
+    <path d="M 12 2.5 L 20.5 7 L 12 11.5 L 3.5 7 Z" />
+    <!-- Left Face (Wireframe / Grid style) -->
+    <path d="M 3 8.5 L 11 12.5 L 11 14.5 L 3 10.5 Z" />
+    <path d="M 3 12.5 L 11 16.5 L 11 18.5 L 3 14.5 Z" />
+    <path d="M 3 16.5 L 11 20.5 L 11 22.5 L 3 18.5 Z" />
+    <!-- Right Face (Solid Shaded) -->
+    <path d="M 13 12.5 L 21 8.5 L 21 20 L 13 22.5 Z" />
+  </g>
+</svg>
