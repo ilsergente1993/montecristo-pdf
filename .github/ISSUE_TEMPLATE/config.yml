@@ -4,5 +4,5 @@ contact_links:
     url: https://github.com/ilsergente1993/montecristo-pdf/blob/main/CONTRIBUTING.md
     about: Please do not open a public issue. Write privately to ciao@montecristo-pdf.it.
   - name: Downloads and FAQ
-    url: https://montecristo-pdf.it/
+    url: https://montecristo-pdf.it/?from=github
     about: Ready-made packages for Linux and Windows, checksums and frequently asked questions.

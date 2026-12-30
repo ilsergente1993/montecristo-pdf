@@ -4,7 +4,7 @@ A native PDF viewer for Linux and Windows, written in C/C++ with GTK 4 and built
 It shows 3D content (U3D and PRC), fills in forms, annotates, verifies digital signatures and protects documents with a password.
 
 This repository holds the source code of each published version of Montecristo, one commit per release.
-Ready-made packages are on the website: <https://montecristo-pdf.it/>.
+Ready-made packages are on the website: <https://montecristo-pdf.it/?from=github>.
 
 ## Licence
 
